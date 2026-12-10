@@ -1,0 +1,4 @@
+frame,box_id,class,x,y,z,l,w,h,yaw,occluded,evidence_note
+s03f57,5602,Bus,2.7506,25.1461,-0.12,11.9007,2.8869,3.2,4.7487853071795865,1,cam05+cam09 visible bus; CenterPoint proposal refined to road plane; 925 LiDAR points; center 25.3 m; partly occluded by white car
+s04f52,5603,Cyclist,-5.1,-30.2,-1.03,2.0,0.9,1.7,4.71239,1,Motorcycle rider visible on cam03; 60 LiDAR points; bottom -1.88 m vs local road -1.90 m; partly occluded on cam07
+s05f37,5604,Car,-2.5,-34.8,-0.94,4.5,2.1,2.2,4.7,0,Blue IVECO van visible on cam03; passenger side windows seen in adjacent s05f45-46; 204 LiDAR points; center 34.89 m; bottom -2.04 m vs road -2.06 m

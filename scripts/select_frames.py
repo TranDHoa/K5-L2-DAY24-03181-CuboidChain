@@ -8,7 +8,7 @@ from collections import Counter
 # CONFIG
 # =============================
 
-DATA_VF = Path("data/Data-VF")
+DATA_VF = Path("Data-VF") if Path("Data-VF").is_dir() else Path("data/Data-VF")
 LOCAL = Path("local")
 
 SEED = 3181

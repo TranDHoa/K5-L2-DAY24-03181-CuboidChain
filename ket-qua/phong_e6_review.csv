@@ -1,0 +1,111 @@
+frame,box_id,class_r0,quyet_dinh,bang_chung
+s01f32,5412,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5414,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5415,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5416,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5417,Car,xoa_E6,cam07: parked two-wheeler row; no car
+s01f32,5418,Car,xoa_E6,cam01+cam03: box overlaps ego hood and empty road at 1.3 m
+s01f32,5419,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5421,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5423,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5424,Cyclist,xoa_E6,cam07: parked scooter row without a rider
+s01f32,5426,Car,xoa_E6,cam07: parked two-wheeler row; no car
+s01f32,5427,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5429,Car,xoa_E6,cam07: planted strip and parked two-wheelers; no car
+s01f32,5430,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5431,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5432,Cyclist,xoa_E6,cam07: parked grey scooter without rider
+s01f32,5433,Car,xoa_E6,cam07: parked scooters; no car
+s01f32,5434,Car,xoa_E6,cam05: hedge in planted strip; no car
+s01f32,5435,Car,xoa_E6,cam07: parked two-wheeler row; no car
+s01f32,5436,Cyclist,xoa_E6,cam07: parked two-wheeler without a rider
+s01f32,5437,Cyclist,xoa_E6,cam01+cam03: roadside hedge; no rider
+s01f32,5439,Car,xoa_E6,cam01+cam03: roadside planting; no car
+s01f32,5440,Cyclist,xoa_E6,cam05: shrub in planted median; no rider
+s01f32,5442,Cyclist,xoa_E6,cam07: parked two-wheeler without rider
+s01f32,5444,Cyclist,xoa_E6,cam07: parked scooter row without a rider
+s01f32,5445,Car,xoa_E6,cam01+cam03: parked two-wheeler row; no car
+s01f32,5446,Cyclist,xoa_E6,cam05: tree and shrub; no rider
+s01f32,5447,Cyclist,xoa_E6,cam05: tree and shrub; no rider
+s01f32,5448,Pedestrian,xoa_E6,cam01: tree and hedge; no pedestrian
+s01f32,5449,Cyclist,xoa_E6,cam05: hedge in planted strip; no rider
+s01f32,5450,Cyclist,xoa_E6,cam07: parked two-wheeler without a rider
+s02f28,5458,Cyclist,xoa_E6,cam08+cam09: bus-stop post; no rider
+s02f28,5461,Car,xoa_E6,cam08: roadside hedge and tree trunk; no car
+s02f28,5464,Cyclist,xoa_E6,cam09: bus-stop post; no rider
+s02f28,5465,Car,xoa_E6,cam01+cam03: cuboid at LiDAR origin on ego vehicle
+s02f28,5472,Cyclist,xoa_E6,cam06: box on white car window; no rider
+s02f28,5473,Cyclist,xoa_E6,cam05: tree and bus stop background; no rider
+s02f28,5474,Cyclist,xoa_E6,cam05: tree trunk at bus stop; no rider
+s02f28,5477,Cyclist,xoa_E6,cam05: planted strip beside car; no rider
+s02f28,5478,Cyclist,xoa_E6,cam06: tree behind white car; no rider
+s02f28,5480,Pedestrian,xoa_E6,cam08+cam09: bus-stop post; no pedestrian
+s03f10,5491,Car,xoa_E6,cam07: roadside hedge and curb; no car
+s03f10,5492,Car,xoa_E6,cam08: roadside hedge and curb; no car
+s03f10,5493,Car,xoa_E6,cam01+cam03: cuboid at LiDAR origin on ego vehicle
+s03f10,5498,Car,xoa_E6,cam07: roadside hedge and curb; no car
+s03f57,5506,Cyclist,xoa_E6,cam08+cam09: tree and grass; no rider
+s03f57,5507,Cyclist,xoa_E6,cam07: signpost and roadside planting; no rider
+s03f57,5510,Car,xoa_E6,cam07: hedge beyond roadside barrier; no car
+s03f57,5511,Cyclist,xoa_E6,cam07: tree trunk and grass; no rider
+s03f57,5512,Car,xoa_E6,cam05: roadside hedge; no car
+s03f57,5513,Car,xoa_E6,cam01+cam03: cuboid at LiDAR origin on ego vehicle
+s03f57,5515,Car,xoa_E6,cam05+cam09: roadside hedge; no car
+s03f57,5516,Cyclist,xoa_E6,cam07: signpost and roadside planting; no rider
+s03f57,5517,Car,xoa_E6,cam05: roadside hedge; no car
+s03f57,5518,Cyclist,xoa_E6,cam08+cam09: tree and grass; no rider
+s03f57,5520,Cyclist,xoa_E6,cam08+cam09: tree and grass; no rider
+s03f57,5521,Car,xoa_E6,cam01+cam06: prelabel projects onto planted median shrubs; only 1 in-box LiDAR point; no vehicle
+s03f57,5522,Car,xoa_E6,cam05+cam09: roadside hedge; no car
+s03f57,5525,Cyclist,xoa_E6,cam07: shrub beyond roadside barrier; no rider
+s03f57,5526,Cyclist,xoa_E6,cam05: shrub; no rider
+s03f57,5528,Car,xoa_E6,cam01+cam06: prelabel projects onto planted median shrubs; no vehicle body
+s03f57,5529,Car,xoa_E6,cam07: fixed banner in park; no car
+s03f57,5530,Car,xoa_E6,cam05+cam09: roadside hedge; no car
+s03f57,5531,Car,xoa_E6,cam05: roadside hedge; no car
+s03f57,5532,Car,xoa_E6,cam01+cam06: prelabel projects onto planted median shrubs; no vehicle body
+s03f57,5533,Car,xoa_E6,cam05+cam09: roadside hedge; no car
+s03f57,5534,Cyclist,xoa_E6,cam08+cam09: tree and grass; no rider
+s03f57,5535,Car,xoa_E6,cam07: signpost in park; no car
+s03f57,5537,Car,xoa_E6,cam05+cam09: roadside hedge; no car
+s03f57,5538,Car,xoa_E6,cam01+cam06: prelabel projects onto planted median shrubs; no vehicle body
+s03f57,5539,Car,xoa_E6,cam05+cam09: roadside hedge; no car
+s03f57,5540,Car,xoa_E6,cam05: roadside hedge; no car
+s04f52,5550,Pedestrian,xoa_E6,cam09: striped roadside pole; no pedestrian
+s04f52,5551,Car,xoa_E6,cam07+cam08: roadside fence behind white SUV; no second car
+s04f52,5552,Car,xoa_E6,cam03: box covers roof of temporary construction shelter; no vehicle; only 3 in-box LiDAR points
+s04f52,5553,Car,xoa_E6,cam01+cam03: cuboid almost contains LiDAR origin on ego vehicle
+s04f52,5554,Car,xoa_E6,cam07+cam08: green roadside fence; no car
+s04f52,5555,Car,xoa_E6,cam07+cam08: roadside fence behind white SUV; no car
+s04f52,5556,Cyclist,xoa_E6,cam08: striped roadside pole; no rider
+s05f37,5564,Car,xoa_E6,"cam05 va cam09: box nam tren hang cay bui phia phai, khong co xe"
+s05f37,5565,Car,xoa_E6,"cam08: box nam tren dai cay bui, khong co than xe; cam07 xac nhan"
+s05f37,5567,Car,xoa_E6,"cam08: box nam tren dai cay bui, khong co than xe; cam07 xac nhan"
+s05f37,5569,Cyclist,xoa_E6,cam05+cam06: planted strip; no rider
+s05f37,5570,Cyclist,xoa_E6,cam07: shrub and trees; no rider
+s05f37,5572,Cyclist,xoa_E6,cam07: shrub and trees; no rider
+s05f37,5573,Car,xoa_E6,cam01+cam03: cuboid at LiDAR origin on ego vehicle
+s05f37,5576,Cyclist,xoa_E6,cam05+cam06: planted strip; no rider
+s05f37,5577,Cyclist,xoa_E6,cam07: planted strip; no rider
+s05f37,5578,Cyclist,xoa_E6,cam03+cam07: tree and shrub; no rider
+s05f37,5579,Pedestrian,xoa_E6,cam05+cam06: planted strip; no pedestrian
+s05f37,5580,Car,xoa_E6,cam03: prelabel center 22 m overlaps 2D projection of bus at about 55 m; only 2 in-box points; no in-range car
+s05f37,5581,Car,xoa_E6,"cam08 va cam09: box nam tren hang cay bui phia trai, khong co xe"
+s05f37,5582,Cyclist,xoa_E6,cam03+cam06: hedge beside road; no rider
+s05f37,5583,Car,xoa_E6,cam07: planted strip with no car
+s05f37,5584,Car,xoa_E6,"cam08: box nam tren dai cay bui, khong co than xe; cam07 xac nhan"
+s05f37,5585,Cyclist,xoa_E6,cam05+cam06: tree and construction vehicle; no rider
+s05f37,5586,Cyclist,xoa_E6,cam07: planted strip with no rider
+s05f37,5588,Car,xoa_E6,"cam08 va cam09: box nam tren hang cay bui phia trai, khong co xe"
+s05f37,5589,Cyclist,xoa_E6,cam07: tree and shrub; no rider
+s05f37,5590,Car,xoa_E6,"cam05 va cam09: box nam tren hang cay bui phia phai, khong co xe"
+s05f37,5591,Car,xoa_E6,cam07: planted strip with no car
+s05f37,5592,Cyclist,xoa_E6,cam07: tree and shrub; no rider
+s05f37,5593,Car,xoa_E6,cam03+cam07: shrub and parked background; no car in cuboid
+s05f37,5594,Car,xoa_E6,cam07: planted strip with no car
+s05f37,5595,Cyclist,xoa_E6,cam03+cam06: hedge beside road; no rider
+s05f37,5596,Car,xoa_E6,cam07: planted strip with no car
+s05f37,5597,Cyclist,xoa_E6,cam05+cam06: planted strip; no rider
+s05f37,5598,Car,xoa_E6,"cam05 va cam09: box nam tren hang cay bui phia phai, khong co xe"
+s05f37,5599,Car,xoa_E6,"cam05: box nam tren hang cay bui gan, khong co than xe"
+s05f37,5601,Car,xoa_E6,"cam05 va cam09: box nam tren hang cay bui phia phai, khong co xe"
