@@ -1,5 +1,7 @@
 # Phong đối chiếu audit L3 vòng 1 · bản rà độc lập
 
+**Cập nhật sau pull `4b96124`:** Hân đã loại 13 dòng K2 L3 trùng; `audit_log_r1.csv` hiện có 108 dòng khác nhau, L3 vẫn có 49 dòng. Hai bảng `id_maps/map_r1_L3_K1.csv` và `map_r1_L3_K2.csv` đã có; 59 hộp K1 dùng lại ID gốc T, còn #64802, #64832, #64854 và #64855 là ID mới không ánh xạ về T. Người dùng cho biết Hân, với vai trò trưởng nhóm, đã xác nhận kết quả; ghi chú của 49 dòng audit L3 vẫn chứa “cần xác minh/xác nhận”, nên cần đồng bộ lại trạng thái bằng văn bản. Đối chiếu bên dưới ghi lại thời điểm trước pull để giữ dấu vết quyết định.
+
 **Nguồn:** `snapshots/r1_L3_T.csv` (87 hộp), `r1_L3_K1.csv` (63 hộp), `r1_L3_K2.csv` (64 hộp), `audit_log_r1.csv` sau commit `81e8bd8`, ảnh camera và LiDAR local. Đây là phản hồi của tác giả L3, **không thay quyết định của Huyền/Hoà hoặc coach**.
 
 ## Kiểm toàn vẹn số liệu
