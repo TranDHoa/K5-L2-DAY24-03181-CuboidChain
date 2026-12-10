@@ -11,7 +11,7 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s03f44,16083,Car,HAN,PHONG,2,E6,chinh,co,T,Box projects inside visible Mercedes in cam01/cam03 with no second vehicle; only 2 LiDAR points; local ID 5647 removed
 1,L2,s05f46,16051,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05 shows hedge at projected box without a car; 1310 LiDAR returns are vegetation; matched local ID removed
 1,L2,s05f46,16074,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05 shows hedge at projected box without a car; only 5 LiDAR points; matched local ID removed
-1,L2,s05f46,,Car,HAN,PHONG,2,E5,nang,co,T,Blue passenger van visible in cam01/cam03/cam07 within about 8 m; 2708 LiDAR points; candidate bottom -1.75 m vs road -1.754 m; added as local ID 5666
+1,L2,s05f46,5666,Car,HAN,PHONG,2,E5,nang,co,T,Blue passenger van visible in cam01/cam03/cam07 within about 8 m; 2708 LiDAR points; candidate bottom -1.75 m vs road -1.754 m; added as local ID 5666
 1,L2,s01f09,15902,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam01/cam07 project box onto roadside hedge without a car; 165 LiDAR returns in box; matched local ID removed
 1,L2,s01f09,15905,Cyclist,HAN,PHONG,2,E6,chinh,co,PL,Cam05/cam09 project box onto sign or roadside vegetation without a rider; vertical returns and box bottom 0.83 m above estimated road; matched local ID removed
 1,L2,s02f45,15961,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05/cam09 project box onto trees and fence without a car; 245 LiDAR returns; matched local ID removed
