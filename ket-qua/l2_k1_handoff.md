@@ -19,3 +19,5 @@ Các mục dưới đây là **nghi vấn**, chưa ghi thành lỗi đã xác nh
 | `s05f46` | ứng viên r0 16054 | Xe công trình màu xanh có thể nằm trong 50 m, có 111 điểm trong hộp pre-label nhưng lớp/kích thước chưa xác định chắc. Kiểm E5 và Car/Truck. |
 
 Mô hình YOLO trên camera chỉ dùng để gợi ý vùng cần kiểm. Nó không quyết định nhãn 3D; nhiều gợi ý thực tế trùng xe đã có ID khác hoặc là xe ngoài phạm vi 50 m.
+
+Snapshot K2 L2 của Huyền và bảng ánh xạ ID đã có trên Git. Đối chiếu K1 → K2 theo từng hộp, các ID chưa ghép và giới hạn khi diễn giải nằm trong `phong_l2_k2_snapshot_review.md`; audit lượt K2 L2 vẫn chưa có.

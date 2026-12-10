@@ -12,4 +12,4 @@ Hai ứng viên E5 trong nhật ký là Car #64854 ở `s05f37` (K1, 36,75 m) v�
 
 Audit L3 còn **ứng viên** 1 E3 và 8 E8 nguồn T, tổng cộng 11 dòng T / 87 hộp = 1,26 **dòng audit đề xuất** trên 10 hộp, không phải tỷ lệ lỗi đã chốt. Tám E8 là các hộp T/K1 bật `occluded=1` nhưng K2 đổi thành 0; ảnh camera ở nhiều ca vẫn thấy vật che. Chưa dùng E8 làm điểm yếu cá nhân đã được Phong đồng thuận về bằng chứng. Chỉ số E5 được chọn để chuẩn bị hành động vì liên quan trực tiếp đến quét vật bỏ sót.
 
-Vòng 2 chưa có snapshot hoặc audit có dữ liệu, nên chưa ghi kết quả trước/sau. Vai K1 L2 của Phong chưa có snapshot K2 L2 để đo lỗi bỏ lọt vòng 1.
+Vòng 2 chưa có snapshot hoặc audit có dữ liệu, nên chưa ghi kết quả trước/sau. Vai K1 L2 của Phong đã có snapshot K2 L2 và bảng ánh xạ ID; đối chiếu sơ bộ nằm trong `phong_l2_k2_snapshot_review.md`. Chưa có audit lượt K2 L2 hoặc quyết định từng ca để đo lỗi bỏ lọt vòng 1.
