@@ -1,6 +1,8 @@
 # Báo cáo điểm yếu v0 · Nhóm 03181
 
-Nguồn: `audit_log_r1.csv` (<số> dòng, <số> lỗi tìm thấy sau lượt 3) · `audit_report_r1.json` · lịch `schedule.csv`
+Nguồn: `audit_log_r1.csv` · `audit_report_r1.json` · lịch `schedule.csv`
+
+> **Bản tạm lúc 18:20, vòng 1 chưa xong.** Đã đủ lượt 2 và 3: L1. Mới có lượt 2: L2, L4. Chưa có dòng nhật ký: L3. Số của L2, L3, L4 sẽ cập nhật khi có `r1_L2_K2`, `r1_L3_K1`, `r1_L3_K2`, `r1_L4_K2` và dòng nhật ký tương ứng. Ở L4 có 6/12 dòng E5 là hộp K1 thêm ở 54–73 m, ngoài phạm vi 50 m; chờ K2 (HAN) xác nhận.
 
 Cơ sở so sánh dùng chung cho chỉ số cá nhân: **số lỗi trên 10 hộp** của snapshot trước lượt kiểm (lỗi tác giả tính trên số hộp `r1_L<n>_T.csv`; lỗi bỏ lọt tính trên số hộp `r1_L<n>_K1.csv`). Vòng 2 đo lại trên đúng định nghĩa này.
 
@@ -10,10 +12,10 @@ Chỉ đếm dòng `nguon_loi = T` (theo `loi_tac_gia` của `audit_report.py`).
 
 | Tác giả | Phần việc | Số hộp T | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng T | Lỗi / 10 hộp | Lỗi PL còn sót |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| HOA | L1 | | | | | | | | | | | | |
-| HAN | L2 | | | | | | | | | | | | |
-| PHONG | L3 | | | | | | | | | | | | |
-| HUYEN | L4 | | | | | | | | | | | | |
+| HOA | L1 | 97 | 0 | 0 | 4 | 0 | 2 | 1 | 0 | 8 | 15 | 1,55 | 1 |
+| HAN | L2 (tạm) | 61 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 4 | 0,66 | 11 |
+| PHONG | L3 (chưa có) | 87 | | | | | | | | | | | |
+| HUYEN | L4 (tạm) | 73 | 0 | 0 | 1 | 0 | 12 | 0 | 0 | 0 | 13 | 1,78 | 0 |
 
 ## Bảng 2 · Lỗi bị bỏ lọt × người kiểm (K1 bỏ, K2 mới bắt)
 
@@ -21,10 +23,10 @@ Bỏ lọt: dòng `luot = 3` có `nguon_loi` là T hoặc PL (theo `loi_con_ton_
 
 | Người kiểm (K1) | Phần việc | Số hộp K1 | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng bỏ lọt | Bỏ lọt / 10 hộp | Gây thêm |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| HAN | L1 | | | | | | | | | | | | |
-| PHONG | L2 | | | | | | | | | | | | |
-| HUYEN | L3 | | | | | | | | | | | | |
-| HOA | L4 | | | | | | | | | | | | |
+| HAN | L1 | 95 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 8 | 10 | 1,05 | 0 |
+| PHONG | L2 (chờ K2) | 50 | | | | | | | | | | | |
+| HUYEN | L3 (chưa có) | | | | | | | | | | | | |
+| HOA | L4 (chờ K2) | 85 | | | | | | | | | | | |
 
 ## Mỗi người một điểm yếu, một hành động
 
