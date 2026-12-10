@@ -4,7 +4,3 @@ s03f10,5494,E4,Cyclist candidate with yellow helmet at roadside; riding status u
 s03f10,5495,E3/E4,Pedestrian box width 1.2236 m exceeds Day13 range; camera shows person beside another object,Separate visible person from nearby bicycle or scooter and fit cuboid
 s03f10,5501,E3,Pedestrian box width 1.2355 m exceeds Day13 range; dark figure partly behind pole,Confirm human body and fit width using another camera and LiDAR
 s03f57,5536,E4/E6,Cyclist candidate near roadside barrier; riding status unclear,Confirm rider and two-wheeler on camera and LiDAR
-s05f37,5563,E6,Car box projects near median shrubs but model cross-check also supports vehicle,Use full-resolution multi-camera and 3D cross-check before any deletion
-s05f37,5568,E6,Car box projects near median shrubs but model cross-check also supports vehicle,Use full-resolution multi-camera and 3D cross-check before any deletion
-s05f37,5571,E3/E4,Car box length 3.0008 m is short and projects onto partially hidden construction vehicle,Determine physical vehicle extent and Car or Truck class from LiDAR and camera
-s05f37,5575,E6,Car box projects at edge of cam05; target identity unclear,Inspect other camera views and 3D points

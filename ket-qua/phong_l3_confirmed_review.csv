@@ -1,0 +1,5 @@
+frame,box_id,decision,evidence_note
+s05f37,5563,retain,Separate white car behind median hedge visible on cam05 and cam09; 49 LiDAR returns in cuboid at 30.33 m; CenterPoint Car IoU 0.705; distinct from box 5568
+s05f37,5568,retain,Second white car behind median hedge visible on cam05 and cam09; 36 LiDAR returns in cuboid at 49.02 m; CenterPoint overlap 0.515 but Truck class disagrees with camera so class remains Car for K1 review
+s05f37,5571,reclassify_occlude_refit,Yellow utility truck has separate cabin and tank body on cam05; changed Car to Truck and occluded to 1; refit 7.0x2.3x2.7 m box covers visible cabin and tank; 1582 LiDAR returns versus 599 before; bottom -1.305 m versus estimated road -1.319 m; length remains an estimate because hedge hides wheels
+s05f37,5575,delete,Box projects onto shrubs at cam05 right edge with no visible car; 50 scattered LiDAR returns include foliage up to about 8 m; bottom about 0.51 m above road estimate; CenterPoint IoU 0 and no camera vehicle detection

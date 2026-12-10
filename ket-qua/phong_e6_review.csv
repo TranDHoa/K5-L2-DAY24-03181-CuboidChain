@@ -109,3 +109,4 @@ s05f37,5597,Cyclist,xoa_E6,cam05+cam06: planted strip; no rider
 s05f37,5598,Car,xoa_E6,"cam05 va cam09: box nam tren hang cay bui phia phai, khong co xe"
 s05f37,5599,Car,xoa_E6,"cam05: box nam tren hang cay bui gan, khong co than xe"
 s05f37,5601,Car,xoa_E6,"cam05 va cam09: box nam tren hang cay bui phia phai, khong co xe"
+s05f37,5575,Car,xoa_E6,"cam05: hop chieu vao bui cay o mep anh, khong thay xe; 50 diem LiDAR ran va keo cao den 8 m nhu tan cay; CenterPoint IoU 0"

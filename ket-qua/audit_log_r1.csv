@@ -5,3 +5,28 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s05f01,64525,Truck,HOA,HAN,2,E3,chinh,co,T,"R-03181-06. Hộp rộng 3,16 m. Cụm điểm trên mặt trước xe rộng khoảng 2,4 m và còn khoảng hở hai mép ở Front/cam09. Đã thu ngang còn 2,55 m và giữ tâm, chiều dài, chiều cao, yaw."
 1,L1,s05f01,64512,Car,HOA,HAN,2,E6,chinh,co,PL,R-03181-02. 788 điểm trong hộp chiếu lên dải cây ở cam05 và cam06. Không thấy thân hoặc bánh xe tại vị trí hộp. Đã xoá hộp ở lượt K1.
 1,L1,s05f01,64513,Car,HOA,HAN,2,E6,chinh,co,T,R-03181-02. 267 điểm trong hộp chiếu lên dải cây ở cam05 và cam06. Vị trí và yaw đã được chỉnh ở lượt T nhưng hộp vẫn bao dải cây. Đã xoá hộp ở lượt K1.
+1,L2,s01f09,15886,Car,HAN,PHONG,2,E6,chinh,co,PL,Task 37 backup restored as task 51; cam05/cam06 show only median hedge at projected box; 750 LiDAR returns are vegetation; local ID 5606 removed
+1,L2,s01f09,15888,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05/cam09 show hedge at projected box without a car; 125 LiDAR returns; matched local ID removed
+1,L2,s03f44,16008,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05/cam09 show median hedge at projected box without a car; 180 LiDAR returns; matched local ID removed
+1,L2,s03f44,16083,Car,HAN,PHONG,2,E6,chinh,co,T,Box projects inside visible Mercedes in cam01/cam03 with no second vehicle; only 2 LiDAR points; local ID 5647 removed
+1,L2,s05f46,16051,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05 shows hedge at projected box without a car; 1310 LiDAR returns are vegetation; matched local ID removed
+1,L2,s05f46,16074,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05 shows hedge at projected box without a car; only 5 LiDAR points; matched local ID removed
+1,L2,s05f46,,Car,HAN,PHONG,2,E5,nang,co,T,Blue passenger van visible in cam01/cam03/cam07 within about 8 m; 2708 LiDAR points; candidate bottom -1.75 m vs road -1.754 m; added as local ID 5666
+1,L2,s01f09,15902,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam01/cam07 project box onto roadside hedge without a car; 165 LiDAR returns in box; matched local ID removed
+1,L2,s01f09,15905,Cyclist,HAN,PHONG,2,E6,chinh,co,PL,Cam05/cam09 project box onto sign or roadside vegetation without a rider; vertical returns and box bottom 0.83 m above estimated road; matched local ID removed
+1,L2,s02f45,15961,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05/cam09 project box onto trees and fence without a car; 245 LiDAR returns; matched local ID removed
+1,L2,s05f46,16049,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05/cam09 show roadside vegetation at projected box without a car; 77 LiDAR returns; matched local ID removed
+1,L2,s05f46,16062,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam05 projects box onto hedge with no vehicle; only 14 LiDAR returns and bottom above road; matched local ID removed
+1,L2,s05f46,16071,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam08/cam09 project box onto intersection lane; 137 returns mostly near ground z=-1.56 m and no vehicle body at box scale; matched local ID removed
+1,L2,s01f09,15891,Cyclist,HAN,PHONG,2,E8,nhe,co,T,Cam08/cam09 show rider partly hidden by median hedge; occluded changed from 0 to 1 on restored copy
+1,L2,s05f46,16048,Car,HAN,PHONG,2,E8,nhe,co,T,Cam01 shows lower half of white car hidden by median hedge; occluded changed from 0 to 1 on restored copy
+1,L1,s01f41,,Car,HOA,PHONG,3,E5,chinh,co,T,R-03181-07. Red/white passenger van behind two cars in cam03 and cam01 at about 44.8 m; rear LiDAR cluster and 75 returns in proposed box. Added local ID 5762; occluded=1; dimensions estimated from partial view.
+1,L1,s03f03,,Cyclist,HOA,PHONG,3,E5,chinh,co,T,R-03181-07. Scooter rider visible in cam03 at about 45 m; 25 LiDAR returns in narrow image ROI at 42.8-43.8 m; added local ID 5763. Box geometry is approximate due to sparse returns.
+1,L1,s01f41,64383,Cyclist,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03 shows lower rider and bicycle partly blocked by hedge; occluded changed 0 to 1. Rider/bicycle separation remains uncertain.
+1,L1,s01f41,64384,Cyclist,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03/cam07 show bicycle partly behind hedge; occluded changed 0 to 1.
+1,L1,s01f50,64412,Car,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03 shows only upper part of distant car above foreground white car; occluded changed 0 to 1.
+1,L1,s01f50,64420,Pedestrian,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03 shows lower body partly hidden by shrub; occluded changed 0 to 1. Person and adjacent riders are close together.
+1,L1,s01f50,64544,Cyclist,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03 shows rider and bicycle partly hidden by shrub; occluded changed 0 to 1.
+1,L1,s04f17,64491,Car,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam05 shows opposite-lane car lower body blocked by median railing; occluded changed 0 to 1.
+1,L1,s05f01,64508,Car,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam05 shows car lower body hidden by red median hedge; occluded changed 0 to 1.
+1,L1,s05f01,64518,Car,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03 shows car lower body hidden by red median hedge; occluded changed 0 to 1.
