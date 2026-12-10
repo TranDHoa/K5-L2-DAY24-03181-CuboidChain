@@ -1,6 +1,6 @@
 # Guideline v1 · bản chuẩn bị của PHONG · chưa có hiệu lực
 
-**Trạng thái:** chưa có đề xuất đổi quy tắc nào được ghi `da_duyet` trong `cr_form.csv` (ĐX-01..03 đều `cho_duyet`, ô người duyệt trống). Theo mục 8.4 của lab, vòng 2 tiếp tục áp dụng quy tắc v0 tương ứng cho tới khi có quyết định duyệt. Bản này giúp nhóm rà nội dung và sẽ chỉ được đổi tên thành `guideline_v1.md` sau khi quyết định được ghi rõ.
+**Trạng thái:** Hân đồng ý trình Coach cả ĐX-01..03, ưu tiên ĐX-02; **chưa phải quyết định duyệt**. `cr_form.csv` vẫn ghi `cho_duyet`, ô người duyệt trống. Theo mục 8.4 của lab, nhóm tiếp tục áp dụng guideline v0 cho tới khi Coach duyệt và ghi rõ mã, nội dung. Bản này giúp nhóm rà nội dung và sẽ chỉ được đổi tên thành `guideline_v1.md` sau khi quyết định được ghi rõ.
 
 **Phạm vi giữ nguyên từ v0:** 24 frame trong `schedule.csv`; 5 lớp Car, Truck, Bus, Pedestrian, Cyclist; tâm vật cách LiDAR ≤50 m; mỗi vật một cuboid Shape theo frame. So Top, Side, Front và camera trước khi lưu; ca mơ hồ ghi chờ phân xử.
 
