@@ -20,8 +20,8 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s05f46,16071,Car,HAN,PHONG,2,E6,chinh,co,PL,Cam08/cam09 project box onto intersection lane; 137 returns mostly near ground z=-1.56 m and no vehicle body at box scale; matched local ID removed
 1,L2,s01f09,15891,Cyclist,HAN,PHONG,2,E8,nhe,co,T,Cam08/cam09 show rider partly hidden by median hedge; occluded changed from 0 to 1 on restored copy
 1,L2,s05f46,16048,Car,HAN,PHONG,2,E8,nhe,co,T,Cam01 shows lower half of white car hidden by median hedge; occluded changed from 0 to 1 on restored copy
-1,L1,s01f41,,Car,HOA,PHONG,3,E5,chinh,co,T,R-03181-07. Red/white passenger van behind two cars in cam03 and cam01 at about 44.8 m; rear LiDAR cluster and 75 returns in proposed box. Added local ID 5762; occluded=1; dimensions estimated from partial view.
-1,L1,s03f03,,Cyclist,HOA,PHONG,3,E5,chinh,co,T,R-03181-07. Scooter rider visible in cam03 at about 45 m; 25 LiDAR returns in narrow image ROI at 42.8-43.8 m; added local ID 5763. Box geometry is approximate due to sparse returns.
+1,L1,s01f41,5762,Car,HOA,PHONG,3,E5,chinh,co,T,R-03181-07. Red/white passenger van behind two cars in cam03 and cam01 at about 44.8 m; rear LiDAR cluster and 75 returns in proposed box. Added local ID 5762; occluded=1; dimensions estimated from partial view.
+1,L1,s03f03,5763,Cyclist,HOA,PHONG,3,E5,chinh,co,T,R-03181-07. Scooter rider visible in cam03 at about 45 m; 25 LiDAR returns in narrow image ROI at 42.8-43.8 m; added local ID 5763. Box geometry is approximate due to sparse returns.
 1,L1,s01f41,64383,Cyclist,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03 shows lower rider and bicycle partly blocked by hedge; occluded changed 0 to 1. Rider/bicycle separation remains uncertain.
 1,L1,s01f41,64384,Cyclist,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03/cam07 show bicycle partly behind hedge; occluded changed 0 to 1.
 1,L1,s01f50,64412,Car,HOA,PHONG,3,E8,nhe,co,T,R-03181-01. Cam03 shows only upper part of distant car above foreground white car; occluded changed 0 to 1.
