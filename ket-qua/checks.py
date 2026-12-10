@@ -1,4 +1,4 @@
-"""Flag cuboids for review using a local VF point cloud and a snapshot CSV."""
+"""Day24 Auto QC v2 candidate: evidence-gated cuboid flags; no automatic edits."""
 
 import argparse
 import csv
@@ -38,15 +38,66 @@ class Context:
                            & (abs(z - box["z"]) <= box["h"] / 2)]
 
     def ground_z(self, box):
-        u, v = self.footprint(box)
-        l, w = box["l"] / 2, box["w"] / 2
-        z = self.points[(u <= l + 4) & (v <= w + 4) & ((u > l) | (v > w)), 2]
-        if len(z) < 12:
+        """Estimate a local ground plane; abstain when support is unreliable."""
+        dx = self.points[:, 0] - box["x"]
+        dy = self.points[:, 1] - box["y"]
+        c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
+        u, v = c*dx+s*dy, -s*dx+c*dy
+        l, w = box["l"]/2, box["w"]/2
+        ring = ((abs(u) <= l+1.6) & (abs(v) <= w+1.6)
+                & ((abs(u) > l+.20) | (abs(v) > w+.20)))
+        pts = np.column_stack((u[ring], v[ring], self.points[ring, 2]))
+        pts = pts[np.isfinite(pts).all(axis=1)]
+        if len(pts) < 40:
             return None
-        ground = float(np.percentile(z, 5))
-        if np.count_nonzero((z >= ground - 0.1) & (z <= ground + 0.15)) < 12:
+        # Equal weight per spatial cell: dense vegetation cannot dominate by count.
+        cells = np.floor(pts[:, :2] / .8).astype(int)
+        _, inverse = np.unique(cells, axis=0, return_inverse=True)
+        samples = []
+        for k in range(int(inverse.max())+1):
+            p = pts[inverse == k]
+            if len(p) >= 5:
+                order = p[np.argsort(p[:, 2])]
+                low = order[:max(2, int(np.ceil(len(p)*.20)))]
+                samples.append(np.median(low, axis=0))
+        if len(samples) < 8:
             return None
-        return ground
+        a = np.asarray(samples)
+        A = np.column_stack((a[:, :2], np.ones(len(a))))
+        # Deterministic robust plane fit. Prefer broad, low, coherent support.
+        rng = np.random.default_rng(24)
+        best = None
+        for _ in range(64):
+            ix = rng.choice(len(a), 3, replace=False)
+            if abs(np.linalg.det(A[ix])) < .12:
+                continue
+            model = np.linalg.solve(A[ix], a[ix, 2])
+            if np.linalg.norm(model[:2]) > .25:
+                continue
+            residual = np.abs(A @ model - a[:, 2])
+            mask = residual <= .12
+            if mask.sum() < max(8, math.ceil(.65*len(a))):
+                continue
+            p = a[mask, :2]
+            if not (p[:,0].min() < -.25 and p[:,0].max() > .25
+                    and p[:,1].min() < -.25 and p[:,1].max() > .25):
+                continue
+            if np.linalg.eigvalsh(np.cov(p.T))[0] < .12:
+                continue
+            score = (int(mask.sum()), -float(np.median(residual[mask])))
+            if best is None or score > best[0]:
+                best = score, mask
+        if best is None:
+            return None
+        mask = best[1]
+        model = np.linalg.lstsq(A[mask], a[mask, 2], rcond=None)[0]
+        if np.linalg.norm(model[:2]) > .25:
+            return None
+        if np.median(np.abs(A[mask] @ model - a[mask, 2])) > .08:
+            return None
+        # The intercept is the road height at the box center (u=v=0).
+        return float(model[2])
+
 
     def size_range(self, cls):
         return tuple((low * 0.85, high * 1.15) for low, high in SIZES[cls])
@@ -76,11 +127,14 @@ def rule_pts(box, ctx):
 # Additional QC heuristics. They flag candidates, not confirmed annotation errors.
 # Thresholds are initial proposals; calibrate with visual review and the audit log.
 DUP_IOU_3D = 0.65
-MAX_SUPPORT_RANGE = 30.0
-MIN_SUPPORT_POINTS = 20
+MAX_SUPPORT_RANGE = 25.0
+MIN_SUPPORT_POINTS = 60
 CENTER_OFFSET_M = 0.30
 ASPECT_SLACK = 0.05
-EMPTY_MARGIN_FRAC = 0.20
+EMPTY_MARGIN_FRAC = 0.25
+CENTER_REL_OFFSET = 0.18
+MIN_CENTER_COVERAGE = 0.55
+MIN_DISTRIBUTION_POINTS = 80
 
 
 def _bev_corners(box):
@@ -147,30 +201,40 @@ def rule_duplicate(box, ctx):
     return []
 
 
-def _support_bounds(box, ctx):
-    """Robust signed local XY support; skip sparse, distant or occluded boxes."""
+def _support_bounds(box, ctx, min_points=MIN_SUPPORT_POINTS):
+    """Robust signed local XYZ support; reject weak or mostly planar returns."""
     if box["occluded"] or math.hypot(box["x"], box["y"]) > MAX_SUPPORT_RANGE:
         return None
     pts = ctx.points_in_box(box)
     pts = pts[np.isfinite(pts[:, :3]).all(axis=1)]
-    # Exclude the bottom 10% of height to reduce road-return contamination.
     pts = pts[pts[:, 2] > box["z"] - 0.4*box["h"]]
-    if len(pts) < MIN_SUPPORT_POINTS:
+    if len(pts) < min_points:
         return None
     dx, dy = pts[:, 0] - box["x"], pts[:, 1] - box["y"]
     c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
-    uv = np.column_stack((c*dx+s*dy, -s*dx+c*dy))
-    lo, hi = np.percentile(uv, [5, 95], axis=0)
-    return lo, hi
+    uvz = np.column_stack((c*dx+s*dy, -s*dx+c*dy, pts[:,2]-box["z"]))
+    lo, hi = np.percentile(uvz, [5, 95], axis=0)
+    if hi[2]-lo[2] < .35*box["h"]:
+        return None
+    # A single visible planar surface is not evidence of the true object center.
+    eig = np.linalg.eigvalsh(np.cov(uvz.T))
+    if eig[-1] <= 0 or eig[0]/eig[-1] < .015:
+        return None
+    return lo[:2], hi[:2]
 
 
 def rule_center_offset(box, ctx):
-    """E7 candidate: robust support midpoint is displaced horizontally > 0.30 m."""
+    """E7 candidate only with broad, non-planar object support."""
     bounds = _support_bounds(box, ctx)
     if bounds is None:
         return []
     lo, hi = bounds
-    return ["E7"] if np.linalg.norm((lo+hi)/2) > CENTER_OFFSET_M else []
+    dims = np.array([box["l"], box["w"]])
+    if np.any((hi-lo)/dims < MIN_CENTER_COVERAGE):
+        return []
+    offset = np.abs((lo+hi)/2)
+    # Absolute guideline threshold plus relative threshold suppresses one-face bias.
+    return ["E7"] if np.any(offset > np.maximum(CENTER_OFFSET_M, CENTER_REL_OFFSET*dims)) else []
 
 
 def rule_aspect_ratio(box, ctx):
@@ -186,17 +250,21 @@ def rule_aspect_ratio(box, ctx):
 
 
 def rule_point_distribution(box, ctx):
-    """E3 candidate: large empty margins on BOTH sides of a local XY axis."""
-    bounds = _support_bounds(box, ctx)
+    """E3 candidate with strong 3D support and corroborating size evidence."""
+    bounds = _support_bounds(box, ctx, MIN_DISTRIBUTION_POINTS)
     if bounds is None:
         return []
     lo, hi = bounds
     dims = np.array([box["l"], box["w"]])
-    margin_low = lo + dims/2
-    margin_high = dims/2 - hi
-    # Both margins >20% means central support spans <60% of that dimension.
-    return ["E3"] if np.any((margin_low > EMPTY_MARGIN_FRAC*dims) &
-                            (margin_high > EMPTY_MARGIN_FRAC*dims)) else []
+    nominal_max = np.array([r[1] for r in SIZES[box["cls"]][:2]])
+    coverage = (hi-lo)/dims
+    empty = ((lo+dims/2 > EMPTY_MARGIN_FRAC*dims) &
+             (dims/2-hi > EMPTY_MARGIN_FRAC*dims))
+    # Large symmetric margins alone can reflect missing LiDAR returns.
+    for i in range(2):
+        if empty[i] and dims[i] > nominal_max[i] and coverage[1-i] >= .65:
+            return ["E3"]
+    return []
 
 
 # R_HEDGE contributed by HAN (scripts/rule_han_hedge.py).
@@ -254,6 +322,77 @@ def rule_ego(box, ctx):
     longitudinal = abs(c * box["x"] + s * box["y"])
     lateral = abs(-s * box["x"] + c * box["y"])
     return ["E6"] if longitudinal < box["l"] / 2 + 0.30 and lateral < box["w"] / 2 + 0.30 else []
+
+
+# R_OCCLUSION: LiDAR ray evidence, not a camera-based occlusion label.
+# Candidate thresholds; fixed before running the evaluation, not keyed to audit IDs.
+OCC_BIN_DEG = 0.35
+OCC_DEPTH_GAP = 0.50
+OCC_MIN_BLOCKED = 8
+OCC_MIN_VISIBLE = 3
+OCC_MIN_FRACTION = 0.35
+
+
+def _ray_box_intervals(box, directions):
+    """Ray vs oriented 3-D box, sensor at (0,0,0), returns entry/exit ranges."""
+    c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
+    rot = np.array([[c, -s, 0.], [s, c, 0.], [0., 0., 1.]])
+    d = directions @ rot
+    o = -np.array([box["x"], box["y"], box["z"]]) @ rot
+    half = np.array([box["l"], box["w"], box["h"]])/2
+    parallel = np.abs(d) < 1e-10
+    invalid = np.any(parallel & (np.abs(o) > half), axis=1)
+    safe = np.where(parallel, 1., d)
+    t1, t2 = (-half-o)/safe, (half-o)/safe
+    entry = np.max(np.where(parallel, -np.inf, np.minimum(t1,t2)), axis=1)
+    exit = np.min(np.where(parallel, np.inf, np.maximum(t1,t2)), axis=1)
+    valid = (~invalid) & (exit >= entry) & (entry > 0)
+    return valid, entry, exit
+
+
+def rule_occlusion(box, ctx):
+    """E8 candidate if unmarked object has strong foreground LiDAR obstruction.
+
+    Sensor viewpoint is only a proxy for camera visibility. No automatic edit.
+    """
+    if box["occluded"] or math.hypot(box["x"], box["y"]) > 50:
+        return []
+    center = np.array([box["x"],box["y"],box["z"]])
+    radius = np.linalg.norm([box["l"],box["w"],box["h"]])/2
+    distance = np.linalg.norm(center)
+    if distance <= radius+1:
+        return []
+    pts = ctx.points[:, :3]
+    rng = np.linalg.norm(pts, axis=1)
+    # Bounding-sphere angular prefilter, plus range cap, before exact slab test.
+    valid = np.isfinite(pts).all(axis=1) & (rng > .3) & (rng <= distance+radius+1.)
+    pts, rng = pts[valid], rng[valid]
+    if len(pts) == 0:
+        return []
+    directions = pts/rng[:,None]
+    cutoff = math.sqrt(max(0., 1-(radius/distance)**2)) - 1e-8
+    mask = (directions @ (center/distance)) >= cutoff
+    directions, rng = directions[mask], rng[mask]
+    if len(rng) < OCC_MIN_BLOCKED+OCC_MIN_VISIBLE:
+        return []
+    hits, entry, exit = _ray_box_intervals(box, directions)
+    d, rng, entry, exit = directions[hits], rng[hits], entry[hits], exit[hits]
+    if len(rng) == 0:
+        return []
+    # Count angular cells, not point density, to reduce oversampling bias.
+    angle = np.column_stack((np.arctan2(d[:,1],d[:,0]),
+                             np.arctan2(d[:,2],np.hypot(d[:,0],d[:,1]))))
+    bins = np.floor(np.degrees(angle)/OCC_BIN_DEG).astype(int)
+    blocked = {tuple(v) for v in bins[rng < entry-OCC_DEPTH_GAP]}
+    visible = {tuple(v) for v in bins[(rng >= entry-.05) & (rng <= exit+.05)]}
+    # Mixed cells are ambiguous; do not count them as foreground evidence.
+    blocked -= visible
+    if len(blocked) < OCC_MIN_BLOCKED or len(visible) < OCC_MIN_VISIBLE:
+        return []
+    if len({v[0] for v in blocked}) < 3 or len({v[1] for v in blocked}) < 2:
+        return []
+    fraction = len(blocked)/len(blocked | visible)
+    return ["E8"] if fraction >= OCC_MIN_FRACTION else []
 
 
 def load_snapshot(path):
