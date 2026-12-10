@@ -33,7 +33,7 @@ Mỗi người tự chọn từ dòng của mình ở Bảng 1 hoặc Bảng 2. 
 | Thành viên | Điểm yếu (có số) | Hành động đo được ở vòng 2 | Chỉ số kiểm tra | Vòng 1 | Mục tiêu vòng 2 |
 | --- | --- | --- | --- | ---: | ---: |
 | HOA | | | | | |
-| HAN | | | | | |
+| HAN | Giữ hộp ma của pre-label trên hàng rào/hàng cây: 12 lỗi E6 trên 61 hộp `r1_L2_T` (11 dòng `nguon_loi = PL`, 1 dòng `T`) | Trước khi lưu, chiếu từng hộp lên camera (cam05/cam09) và chỉ giữ hộp có thân xe hoặc người; chạy `R_HEDGE` làm cờ soi lại | Số lỗi E6 trên 10 hộp `r2_L2_T` (E6 do K1, K2 ghi ở lượt 2–3) | 1,97 (12/61) | ≤ 1,0 (giảm 49,2%) |
 | PHONG | | | | | |
 | HUYEN | | | | | |
 
