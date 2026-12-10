@@ -1,6 +1,6 @@
 frame,box_id,flag,observation,needed_review
-s01f32,5425,E4/E6,Cyclist candidate near parked two-wheelers; rider not confirmed,Inspect full-resolution cam07 and 3D points before retaining or deleting
-s03f10,5494,E4,Cyclist candidate with yellow helmet at roadside; riding status unclear,Confirm rider and two-wheeler on camera and LiDAR
-s03f10,5495,E3/E4,Pedestrian box width 1.2236 m exceeds Day13 range; camera shows person beside another object,Separate visible person from nearby bicycle or scooter and fit cuboid
-s03f10,5501,E3,Pedestrian box width 1.2355 m exceeds Day13 range; dark figure partly behind pole,Confirm human body and fit width using another camera and LiDAR
-s03f57,5536,E4/E6,Cyclist candidate near roadside barrier; riding status unclear,Confirm rider and two-wheeler on camera and LiDAR
+s01f32,5425,E4,Cyclist retained with occluded=1; cam07 shows a person beside or on a scooter but exact riding status remains ambiguous,K1 inspect full resolution cameras and 3D points to settle Cyclist versus Pedestrian
+s03f57,5764,E2,Second Bus added from cam09 and LiDAR; cuboid bottom -1.55 m versus local ground estimate -1.235 m where median hedge may contaminate ground estimate,K1 inspect 3D side view and local road elevation; do not shift solely to clear script flag
+s03f10,5765,E4,White van added as Car; cam09 and LiDAR confirm a vehicle but passenger versus cargo use is not fully visible,K1 check additional cameras or adjacent frames for class
+s01f32,,E5 candidate,Far gray car visible through shrubs on cam03 around 43 m; visible LiDAR returns may belong to shrubs and a reliable 3D cuboid was not established,K1 scan this area; not counted as confirmed missed object
+s05f37,,E5 candidate,Small white car shape behind hedge on cam09; sparse returns and overlap with existing cars make separate 3D instance uncertain,K1 inspect multiple views and LiDAR before adding a box
