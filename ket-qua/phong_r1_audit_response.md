@@ -1,14 +1,14 @@
-# Phản hồi kiểm toán L3 vòng 1 · PHONG
+# Đối chiếu các ca L3 vòng 1 · PHONG
 
-**Nguồn đối chiếu:** `snapshots/r1_L3_T.csv` (87 hộp), `r1_L3_K1.csv` (63 hộp), `r1_L3_K2.csv` (64 hộp), `audit_log_r1.csv`, bảng ánh xạ ID, ảnh camera và LiDAR local. Phong ghi nhận bằng chứng và những ca cần người kiểm xác nhận; văn bản này không thay kết luận của Huyền/Hoà hoặc quyết định Coach.
+**Nguồn đối chiếu:** `snapshots/r1_L3_T.csv` (87 hộp), `r1_L3_K1.csv` (63 hộp), `r1_L3_K2.csv` (64 hộp), bảng ánh xạ ID, ảnh camera và LiDAR local. Các mã lỗi dưới đây là phân loại cần kiểm từ bản rà snapshot, **không phải dòng audit L3 hiện hành**. Tài liệu ghi nhận bằng chứng và những ca cần người kiểm xác nhận; không thay kết luận của Huyền/Hoà hoặc quyết định Coach.
 
 ## Kiểm toàn vẹn số liệu
 
-- `audit_log_r1.csv` có **108 dòng không trùng** sau khi Hân bỏ 13 dòng K2 L3 bị lặp; L3 có **49 dòng** (36 K1, 13 K2). Hân xác nhận đã tổng hợp, còn kết luận từng ca do Huyền và Hoà rà lại. Cả 49 dòng L3 vẫn ghi `CẦN XÁC MINH` hoặc `cần xác nhận`; chưa dùng làm số lỗi cá nhân đã chốt.
+- `audit_log_r1.csv` hiện có **37 dòng và không có L3**. Nhóm đã rút 49 dòng L3 của bản sơ bộ (36 K1, 13 K2); các dòng đó không được dùng để tính lỗi hoặc chỉ số cá nhân. Chênh lệch snapshot chỉ là cơ sở để người kiểm đối chiếu lại.
 - Bảng `id_maps/map_r1_L3_K1.csv` và `map_r1_L3_K2.csv` lưu ID của task khôi phục và ID gốc. K1 có 59 hộp dùng lại ID T và bốn ID mới #64802, #64832, #64854, #64855. Chênh lệch 87 → 63 hộp là chênh lệch ròng, **không đồng nghĩa 24 hộp T sai**. Các ca đổi lớp, xóa hoặc thêm cần audit và ảnh, không chỉ khoảng cách giữa tâm hộp.
-- `script_eval_r1_v2.json` được tạo trước khi bổ sung audit L3: trường `audit_so_duoc=29` không đại diện cho 108 dòng hiện tại.
+- `script_eval_r1_v2.json` là kết quả chạy trên trạng thái audit trước đây: trường `audit_so_duoc=29` không đại diện cho 37 dòng hiện tại.
 
-## Các kết luận liên quan trực tiếp đến hộp tác giả
+## Các ca cần đối chiếu với hộp tác giả
 
 | Ca | Bằng chứng đối chiếu | Nhận định của Phong |
 | --- | --- | --- |
@@ -21,6 +21,6 @@
 
 ## Bước Phong có thể làm trước vòng 2
 
-- Điểm cần rèn theo dữ liệu hiện có: quét vật nhỏ và xe sau dải cây ở khoảng 30–50 m. Có **2 ứng viên E5 tác giả** trong audit L3 (#64854 và #64856), trong đó #64856 có bằng chứng ảnh và 25 điểm nhưng hộp chưa sạch; số lỗi chính thức vẫn chưa xác định. Chưa đưa tỷ lệ lỗi cá nhân vào `member_report_v0.md` khi các dòng audit còn ghi cần xác minh.
-- Hành động đo được cho L3 vòng 2: quét **6/6 frame** cả vùng không có pre-label; mỗi ứng viên 30–50 m đối chiếu ít nhất hai camera nếu thấy được và một cụm LiDAR riêng; ghi quyết định giữ/thêm/bỏ kèm ID. Mục tiêu đề xuất là **0 E5 được K1/K2 xác nhận còn sót**, nhưng chỉ số vòng 1 phải chốt sau khi Huyền/Hoà xác minh audit.
-- Huyền/Hoà cần xác nhận các ca trong bảng và cung cấp căn cứ camera/3D cho những dòng đang ghi `cần xác minh`; Hân cập nhật số liệu báo cáo khi các quyết định đã được ghi nhận.
+- Điểm cần rèn theo dữ liệu snapshot: quét vật nhỏ và xe sau dải cây ở khoảng 30–50 m. Hai vị trí #64854 và #64856 là **ứng viên E5 để người kiểm xem lại**, không có dòng trong audit hiện hành. #64856 có bằng chứng ảnh và 25 điểm nhưng hộp chưa sạch; chưa thể tính tỷ lệ lỗi cá nhân từ hai vị trí này.
+- Hành động đo được cho L3 vòng 2: quét **6/6 frame** cả vùng không có pre-label; mỗi ứng viên 30–50 m đối chiếu camera khả dụng và một cụm LiDAR riêng; ghi quyết định giữ/thêm/bỏ kèm ID. Mục tiêu 0 E5 chỉ có thể chốt nếu số gốc vòng 1 được xác minh và lớn hơn 0.
+- Huyền/Hoà cần ghi quyết định từng ca vào audit hiện hành kèm căn cứ camera/3D nếu tiếp tục kiểm L3; Hân cập nhật số liệu báo cáo khi các quyết định đã được ghi nhận.

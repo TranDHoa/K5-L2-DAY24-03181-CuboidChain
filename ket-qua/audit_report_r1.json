@@ -37,33 +37,8 @@
     },
     {
       "tac_gia": "HUYEN",
-      "ma_loi": "E3",
-      "so_loi": 5
-    },
-    {
-      "tac_gia": "HUYEN",
       "ma_loi": "E5",
-      "so_loi": 7
-    },
-    {
-      "tac_gia": "HUYEN",
-      "ma_loi": "E8",
-      "so_loi": 12
-    },
-    {
-      "tac_gia": "PHONG",
-      "ma_loi": "E3",
-      "so_loi": 1
-    },
-    {
-      "tac_gia": "PHONG",
-      "ma_loi": "E5",
-      "so_loi": 2
-    },
-    {
-      "tac_gia": "PHONG",
-      "ma_loi": "E8",
-      "so_loi": 8
+      "so_loi": 6
     }
   ],
   "loi_con_ton_sau_k1": [
@@ -74,46 +49,6 @@
     },
     {
       "k1": "HAN",
-      "ma_loi": "E8",
-      "so_loi": 8
-    },
-    {
-      "k1": "HOA",
-      "ma_loi": "E3",
-      "so_loi": 4
-    },
-    {
-      "k1": "HOA",
-      "ma_loi": "E5",
-      "so_loi": 1
-    },
-    {
-      "k1": "HOA",
-      "ma_loi": "E6",
-      "so_loi": 3
-    },
-    {
-      "k1": "HOA",
-      "ma_loi": "E8",
-      "so_loi": 12
-    },
-    {
-      "k1": "HUYEN",
-      "ma_loi": "E1",
-      "so_loi": 3
-    },
-    {
-      "k1": "HUYEN",
-      "ma_loi": "E3",
-      "so_loi": 1
-    },
-    {
-      "k1": "HUYEN",
-      "ma_loi": "E5",
-      "so_loi": 1
-    },
-    {
-      "k1": "HUYEN",
       "ma_loi": "E8",
       "so_loi": 8
     }

@@ -10,7 +10,7 @@
 | 2 | ĐX-01 · `R-03181-02` | Chỉ giữ Cyclist pre-label khi camera cho thấy người đang lái hoặc ngồi trên xe hai bánh và LiDAR hỗ trợ cụm người/xe; xe đỗ không người lái là E6. | R0 L3 có 57 Cyclist pre-label, 51 hộp bị loại sau rà camera; `s01f32 #5424` là xe đỗ. |
 | 3 | ĐX-03 · `R-03181-05` | Khi quét E5, đối chiếu xe thân dài chở khách bằng camera và LiDAR; tạo hộp Bus nếu tâm ≤50 m và hình học đủ rõ. | R0 L3 không có Bus; lượt tác giả thêm #5602 và #5764 trong phạm vi. Bus #64855 ở K1/K2 L3 cách LiDAR 59,91 m, ngoài phạm vi v0. |
 
-Số hộp loại hoặc thêm ở trên là kết quả đối chiếu pre-label và snapshot. Chúng **không biến 49 dòng audit L3 thành lỗi đã xác nhận**: Hân đã tổng hợp 36 dòng K1 và 13 dòng K2 sau khử trùng, còn kết luận từng ca do Huyền và Hoà rà lại. Chi tiết từng đề xuất nằm trong `cr_form.csv`; các ca audit có ý kiến phản hồi của Phong nằm trong `phong_r1_audit_response.md`.
+Số hộp loại hoặc thêm ở trên là kết quả đối chiếu pre-label và snapshot, không phải số lỗi đã xác nhận qua audit. `audit_log_r1.csv` hiện không có dòng L3 sau khi nhóm rút các dòng sơ bộ. Chi tiết từng đề xuất nằm trong `cr_form.csv`; các ca cần đối chiếu thêm nằm trong `phong_r1_audit_response.md`.
 
 ## Nội dung cần Coach quyết định
 

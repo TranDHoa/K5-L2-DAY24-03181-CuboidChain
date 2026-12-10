@@ -1,8 +1,10 @@
 # Báo cáo điểm yếu v0 · Nhóm 03181
 
-Nguồn: `audit_log_r1.csv` · `audit_report_r1.json` · lịch `schedule.csv`
+**Trạng thái:** Các bảng dưới là bản lưu theo audit 108 dòng trước khi nhóm rút 71 dòng. Audit hiện hành có **37 dòng**, không có L3 hoặc lượt K2 L4; `audit_report_r1.json` đã được tính lại từ 37 dòng. **Không dùng các bảng lịch sử dưới đây để chốt lỗi cá nhân hoặc đo cải thiện vòng 2.** Báo cáo v0 cần được Hân cập nhật khi audit đủ căn cứ.
 
-> **Cập nhật 22:55.** Số đếm từ `audit_log_r1.csv` (108 dòng, sau khi bỏ 13 dòng lặp và remap ID L3) và `audit_report_r1.json`; mỗi lỗi đếm một lần theo (frame, box_id, mã lỗi). L1 và L4 đủ lượt 2 và 3. L2 chưa có K2 (HUYEN). **L3: cả 49 dòng còn ghi “cần xác minh”** (K1 HUYEN, K2 HOA), nên số của PHONG (Bảng 1) và HUYEN (Bảng 2) chưa phải số chốt. 6 hộp K1 thêm ở L4 ngoài 50 m đã được HOA bỏ khỏi nhật ký; hộp vẫn còn trong snapshot, chờ xử lý ở vòng 2.
+Nguồn của bản lưu: audit và báo cáo trước khi rút dòng · lịch `schedule.csv`
+
+> **Bản lưu lúc 22:55, không hiện hành.** Các số dưới đây từng được tính từ bản audit 108 dòng sau khử trùng và ánh xạ ID L3; mỗi lỗi đếm một lần theo (frame, box_id, mã lỗi). Tại thời điểm lập bản này, L1 và L4 có lượt 2 và 3, L2 chưa có K2 (HUYEN), còn 49 dòng L3 ghi “cần xác minh” (K1 HUYEN, K2 HOA). Sáu hộp K1 thêm ở L4 ngoài 50 m đã được HOA bỏ khỏi nhật ký khi đó; hộp vẫn còn trong snapshot, chờ xử lý ở vòng 2.
 
 Cơ sở so sánh dùng chung cho chỉ số cá nhân: **số lỗi trên 10 hộp** của snapshot trước lượt kiểm (lỗi tác giả tính trên số hộp `r1_L<n>_T.csv`; lỗi bỏ lọt tính trên số hộp `r1_L<n>_K1.csv`). Vòng 2 đo lại trên đúng định nghĩa này.
 
