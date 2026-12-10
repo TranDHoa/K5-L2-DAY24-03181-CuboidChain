@@ -59,3 +59,13 @@ Danh sách frame chi tiết được lưu trong schedule.csv.
 - Vòng 2 đảo thứ tự K1 và K2.
 - Snapshot được lưu riêng sau từng lượt.
 - Không đưa dữ liệu thô, ảnh camera, BEV hoặc Gold lên repository công khai.
+
+## 7. Làm việc từ xa và giữ ID hộp
+
+Nhóm làm từ xa nên không sang máy tác giả được. Task được chuyền giữa các máy bằng bản backup CVAT (Actions → Backup Task) qua kênh riêng của nhóm; tệp backup chứa dữ liệu VF nên không commit.
+
+- Khi khôi phục backup trên máy khác, CVAT cấp ID mới cho mọi hộp, nên snapshot của người kiểm không còn chung ID với lượt trước.
+- Sau mỗi lượt K1 và K2, người kiểm xuất snapshot vào `local/cvat_raw/`, rồi chạy `scripts/remap_ids.py` so với snapshot lượt ngay trước (K1 so `_T`, K2 so `_K1`). Script ghép một-một theo frame, lớp và khoảng cách tâm BEV ≤ 1,0 m, trả lại ID của lượt trước; hộp không ghép được giữ ID CVAT và được in ra để kiểm tay.
+- Bảng đối chiếu ID CVAT → ID gốc nằm trong `ket-qua/id_maps/map_<snapshot>.csv`. Audit lead dùng bảng này để đổi `box_id` trong dòng nhật ký về ID gốc trước khi gộp.
+- Mỗi lần đổi ID được kiểm bằng cách đối chiếu thay đổi giữa hai snapshot với dòng nhật ký của lượt đó. Ví dụ L1 K1: 97 hộp T, 95 hộp K1 ghép đủ; 4 hộp sửa và 2 hộp xóa khớp đúng 6 dòng nhật ký.
+- Tác giả làm trên task gốc của mình nên snapshot `r0` và `_T` giữ nguyên ID CVAT.
