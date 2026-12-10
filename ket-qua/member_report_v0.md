@@ -2,7 +2,7 @@
 
 Nguồn: `audit_log_r1.csv` · `audit_report_r1.json` · lịch `schedule.csv`
 
-> **Bản tạm lúc 18:20, vòng 1 chưa xong.** Đã đủ lượt 2 và 3: L1. Mới có lượt 2: L2, L4. Chưa có dòng nhật ký: L3. Số của L2, L3, L4 sẽ cập nhật khi có `r1_L2_K2`, `r1_L3_K1`, `r1_L3_K2`, `r1_L4_K2` và dòng nhật ký tương ứng. Ở L4 có 6/12 dòng E5 là hộp K1 thêm ở 54–73 m, ngoài phạm vi 50 m; chờ K2 (HAN) xác nhận.
+> **Cập nhật 22:55.** Số đếm từ `audit_log_r1.csv` (108 dòng, sau khi bỏ 13 dòng lặp và remap ID L3) và `audit_report_r1.json`; mỗi lỗi đếm một lần theo (frame, box_id, mã lỗi). L1 và L4 đủ lượt 2 và 3. L2 chưa có K2 (HUYEN). **L3: cả 49 dòng còn ghi “cần xác minh”** (K1 HUYEN, K2 HOA), nên số của PHONG (Bảng 1) và HUYEN (Bảng 2) chưa phải số chốt. 6 hộp K1 thêm ở L4 ngoài 50 m đã được HOA bỏ khỏi nhật ký; hộp vẫn còn trong snapshot, chờ xử lý ở vòng 2.
 
 Cơ sở so sánh dùng chung cho chỉ số cá nhân: **số lỗi trên 10 hộp** của snapshot trước lượt kiểm (lỗi tác giả tính trên số hộp `r1_L<n>_T.csv`; lỗi bỏ lọt tính trên số hộp `r1_L<n>_K1.csv`). Vòng 2 đo lại trên đúng định nghĩa này.
 
@@ -13,9 +13,9 @@ Chỉ đếm dòng `nguon_loi = T` (theo `loi_tac_gia` của `audit_report.py`).
 | Tác giả | Phần việc | Số hộp T | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng T | Lỗi / 10 hộp | Lỗi PL còn sót |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | HOA | L1 | 97 | 0 | 0 | 4 | 0 | 2 | 1 | 0 | 8 | 15 | 1,55 | 1 |
-| HAN | L2 (tạm) | 61 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 4 | 0,66 | 11 |
-| PHONG | L3 (chưa có) | 87 | | | | | | | | | | | |
-| HUYEN | L4 (tạm) | 73 | 0 | 0 | 1 | 0 | 12 | 0 | 0 | 0 | 13 | 1,78 | 0 |
+| HAN | L2 (chờ K2) | 61 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 2 | 4 | 0,66 | 11 |
+| PHONG | L3 (chưa xác nhận) | 87 | 0 | 0 | 1 | 0 | 2 | 0 | 0 | 8 | 11 | 1,26 | 38 |
+| HUYEN | L4 | 73 | 0 | 0 | 5 | 0 | 7 | 0 | 0 | 12 | 24 | 3,29 | 3 |
 
 ## Bảng 2 · Lỗi bị bỏ lọt × người kiểm (K1 bỏ, K2 mới bắt)
 
@@ -25,8 +25,8 @@ Bỏ lọt: dòng `luot = 3` có `nguon_loi` là T hoặc PL (theo `loi_con_ton_
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | HAN | L1 | 95 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 8 | 10 | 1,05 | 0 |
 | PHONG | L2 (chờ K2) | 50 | | | | | | | | | | | |
-| HUYEN | L3 (chưa có) | | | | | | | | | | | | |
-| HOA | L4 (chờ K2) | 85 | | | | | | | | | | | |
+| HUYEN | L3 (chưa xác nhận) | 63 | 3 | 0 | 1 | 0 | 1 | 0 | 0 | 8 | 13 | 2,06 | 0 |
+| HOA | L4 | 85 | 0 | 0 | 4 | 0 | 1 | 3 | 0 | 12 | 20 | 2,35 | 1 |
 
 ## Mỗi người một điểm yếu, một hành động
 
