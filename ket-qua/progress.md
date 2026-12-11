@@ -1,6 +1,6 @@
 # Tiến độ nhóm Day 24 · 03181
 
-**Cập nhật:** 2026-12-11  
+**Cập nhật:** 2026-12-11
 **Căn cứ:** nhánh `team/main` tại commit `526d249` và các hồ sơ đang có trong `ket-qua/`.
 
 ## Đã có
