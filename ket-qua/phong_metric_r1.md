@@ -1,6 +1,14 @@
-# Chỉ số cá nhân PHONG trước vòng 2 · chưa có số gốc được xác nhận
+# Chỉ số cá nhân PHONG trước vòng 2
 
 **Phạm vi:** vai tác giả L3 ở vòng 1, 6 frame; snapshot `snapshots/r1_L3_T.csv` có 87 cuboid. Nhóm đã rút 49 dòng L3 từng ở bản audit sơ bộ; `audit_log_r1.csv` hiện có 37 dòng và **không có dòng L3**. Không có audit L3 hiện hành để xác lập tỷ lệ lỗi cá nhân; vắng dòng audit không đồng nghĩa không có lỗi.
+
+## Chỉ số quá trình Phong chọn
+
+Điểm cần cải thiện là số ca tác giả vẫn phải chuyển K1 phân xử khi bàn giao. `phong_pending_review.csv` có **5 ca trên 87 hộp T**, tương đương **0,57 ca/10 hộp** (giá trị chưa làm tròn: 50/87). Hai ca chưa có box ID vẫn được tính vì tác giả đã ghi vùng nghi thiếu vật. Mục tiêu vòng 2 là **≤0,25 ca/10 hộp** trên cùng sáu frame L3, đo tại thời điểm Phong bàn giao snapshot `r2_L3_T.csv` cho K1.
+
+Vòng 2 dùng cùng định nghĩa: đếm các dòng trong danh sách ca tác giả chuyển K1 vì nhãn hoặc quyết định giữ/thêm/xóa còn cần phân xử; chia cho số hộp `r2_L3_T.csv` rồi nhân 10. Mọi ca đã đóng phải có quyết định và căn cứ camera/LiDAR trong nhật ký rà, không được giảm tử số bằng cách bỏ qua vùng mơ hồ. Hân làm K1 có thể kiểm lại các quyết định này. Đây là **chỉ số chất lượng bàn giao**, không phải tỷ lệ lỗi cuboid hay bằng chứng nhãn đã tốt hơn. Chỉ dùng để tính điểm cải thiện nếu nhóm và Coach chấp nhận cùng định nghĩa đo cho hai vòng.
+
+## Ứng viên chỉ số lỗi nhãn chưa dùng
 
 | Chỉ số dự kiến chọn | Số gốc vòng 1 | Mục tiêu vòng 2 | Cách đo khi có audit đã xác minh |
 | --- | ---: | ---: | --- |

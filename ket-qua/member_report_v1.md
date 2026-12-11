@@ -12,7 +12,7 @@ Cách tính mức đạt (RUBRIC): mức đạt = (vòng 2 − vòng 1) / (mục
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
 | HOA | | | | | | chưa đo | |
 | HAN | Giữ hộp ma pre-label trên hàng rào/hàng cây: 12 E6 / 61 hộp `r1_L2_T` | Chiếu từng hộp lên camera trước khi lưu; dùng `R_HEDGE` làm cờ soi lại | Lỗi E6 (T + PL) do K1, K2 ghi / 10 hộp `r_L2_T` | 1,97 (12/61) | ≤ 1,0 | chưa đo | |
-| PHONG | | | | | | chưa đo | |
+| PHONG | L3 T còn 5 ca chuyển K1 phân xử trên 87 hộp | Rà camera/LiDAR và ghi quyết định có căn cứ trước khi bàn giao; giữ danh sách ca còn cần K1 phân xử | Số ca tác giả chuyển K1 phân xử / 10 hộp T trên cùng 6 frame L3; chỉ số quá trình, chờ nhóm/Coach chấp nhận | 0,57 (5/87 × 10) | ≤0,25 | chưa đo | |
 | HUYEN | | | | | | chưa đo | |
 
 Mức đạt trung bình: chưa tính. Điểm cải thiện nhóm: chưa tính.
