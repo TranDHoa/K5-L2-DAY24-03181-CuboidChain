@@ -1,0 +1,22 @@
+frame,box_id_vong1,co,quyet_dinh,bang_chung,box_id_cvat,nguoi_ra
+s03f18,64641,E8,da_bat_occluded,cam01/cam07: người và xe đạp tiền cảnh che một phần thân xe.,16810,HAN
+s03f18,64642,E8,da_bat_occluded,cam01/cam03/cam06: sedan đi gần hơn che đầu sedan phía sau.,16811,HAN
+s03f18,64649,E8,da_bat_occluded,cam01/cam03/cam07: người đi bộ và vật ở tiền cảnh che phần thân SUV trắng.,16816,HAN
+s03f18,64744,E8,da_bat_occluded,cam05/cam09: xe phía trước che phần đầu/thân dưới của van trong hàng xe.,16821,HAN
+s03f18,64756,OUTSIDE_50M,loai_ngoai_pham_vi,Tâm cách LiDAR 59.47 m. Bỏ khỏi phạm vi vòng 2 theo guideline v0.,,HAN
+s03f18,64757,OUTSIDE_50M,loai_ngoai_pham_vi,Tâm cách LiDAR 58.97 m. Bỏ khỏi phạm vi vòng 2 theo guideline v0.,,HAN
+s04f04,64671,E8,da_bat_occluded,cam08/cam09: van trắng tiền cảnh che một phần xe đỏ phía sau.,16835,HAN
+s04f04,64751,E8,da_bat_occluded,cam08/cam09: rào tạm và người ở trước che một phần vùng xe.,16840,HAN
+s04f04,64759,E8,da_bat_occluded,cam08/cam09: thanh rào và cọc tiền cảnh che thân/phần dưới của người đi bộ.,16842,HAN
+s04f04,64762,OUTSIDE_50M,loai_ngoai_pham_vi,Tâm cách LiDAR 60.68 m. Bỏ khỏi phạm vi vòng 2 theo guideline v0.,,HAN
+s04f04,64763,OUTSIDE_50M,loai_ngoai_pham_vi,Tâm cách LiDAR 73.11 m. Bỏ khỏi phạm vi vòng 2 theo guideline v0.,,HAN
+s04f47,64765,OUTSIDE_50M,loai_ngoai_pham_vi,Tâm cách LiDAR 54.09 m. Bỏ khỏi phạm vi vòng 2 theo guideline v0.,,HAN
+s04f47,64766,OUTSIDE_50M,loai_ngoai_pham_vi,Tâm cách LiDAR 67.24 m. Bỏ khỏi phạm vi vòng 2 theo guideline v0.,,HAN
+s03f18,64643,E8,giu_tam_cho_kiem,Cam01/cam07 thấy phần lớn người đi bộ; xe đạp lấn vùng thấp. Cần K1 xác định phần cơ thể bị che có đáng kể.,16812,HAN
+s03f18,64648,E8,giu_hop,"Cam06 quan sát thân sedan, không thấy vật che rõ tại phần hiện quan sát được.",16815,HAN
+s04f04,64667,E7,giu_tam_cho_kiem,Cam01/cam03 cho thấy đuôi xe đúng vùng chiếu; trung vị cụm điểm nằm về mặt đuôi do góc nhìn. Chưa xác nhận lệch tâm vật.,16831,HAN
+s04f04,64669,E7,giu_tam_cho_kiem,Cam08/cam09 xác nhận mặt trước xe. Điểm chủ yếu trên mặt trước; chưa đủ bằng chứng để dời tâm theo số đo script.,16833,HAN
+s05f17,64715,E8,giu_hop,Cam06 thấy thân và bánh của SUV trắng; cam01 có cây ở mép phía sau. Cần xét lại nếu có bằng chứng che đáng kể.,16857,HAN
+s05f17,64752,E6,giu_hop_co_nham,"Cam05/cam06 thấy cabin, thùng và bánh xe tải xanh; 6211 điểm trong hộp. Hàng cây che phần dưới.",16863,HAN
+s05f17,64753,E3,giu_tam_cho_kiem,"Van thân cao, còn cửa kính hông. Hàng cây che phần dưới; chưa chốt kích thước 3D hoặc đổi lớp.",16864,HAN
+s03f18,,E5,cho_kiem_k1,"Cam05/cam09: có xe trong hàng sau van, ứng viên r0 64657 khoảng 30,56 m. Kiểm vật riêng trước khi thêm.",,HAN

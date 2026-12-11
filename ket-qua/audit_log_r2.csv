@@ -1,1 +1,19 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L2,s02f13,16754,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay K1. R-03181-01. cam05/cam09: lan can và xe tối ở phía trước che bánh và phần dưới van xanh. Đã bật occluded trên CVAT.,khong
+2,L2,s02f13,16755,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay K1. R-03181-01. cam01/cam03/cam06: lan can che phần dưới đầu xe đen. Đã bật occluded trên CVAT.,khong
+2,L2,s02f13,16747,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay K1. R-03181-01. cam05/cam06: lan can che bánh và phần thân dưới sedan trắng. Đã bật occluded trên CVAT.,khong
+2,L2,s02f13,16751,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay K1. R-03181-01. cam01/cam03/cam06: lan can che bánh và phần thân dưới sedan đen. Đã bật occluded trên CVAT.,khong
+2,L2,s02f45,16761,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay K1. R-03181-01. cam01/cam03/cam06: lan can che gầm và bánh xe đỏ. Đã bật occluded trên CVAT.,khong
+2,L2,s02f45,16763,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay K1. R-03181-01. cam01/cam06: lan can che bánh và phần thân dưới sedan xám. Đã bật occluded trên CVAT.,khong
+2,L2,s02f45,16765,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay K1. R-03181-01. cam09: sedan trắng chạy trước che góc phần dưới xe phía sau; cam05 cho thấy đây là xe riêng. Đã bật occluded trên CVAT.,khong
+2,L2,s05f46,16787,Truck,HAN,HAN,2,E5,chinh,co,T,"HAN rà thay K1. Cam08/cam09 xác nhận xe tải xanh riêng; đã căn hộp Truck theo cụm LiDAR ở 46,28 m, kích thước 4,48 × 2,06 × 3,03 m, bật occluded. Chiều và kích thước được ước lượng từ camera và LiDAR.",khong
+2,L2,s02f13,16758,Pedestrian,HAN,HAN,3,E4,nang,co,T,"HAN rà thay K2. Cam09: người áo be đi bộ cạnh xe và dắt tay lái. Đổi Cyclist → Pedestrian, thu hộp theo thân người; 36 điểm trong hộp. Cam08 có lan can che nên bật occluded.",khong
+2,L2,s02f13,16788,Cyclist,HAN,HAN,3,E5,chinh,co,T,"HAN rà thay K2. Cam08/cam09: người áo trắng đang đạp xe, khác người dắt xe. Tâm khoảng 30,77 m; 46 điểm LiDAR trong hộp. Thêm cuboid Cyclist.",khong
+2,L2,s01f09,16743,Car,HAN,HAN,3,E8,nhe,co,T,HAN rà thay K2. Cam06 frame 9 thấy mui xe trắng nằm sau hàng cây; frame lân cận hỗ trợ nhận diện. Giữ hộp và bật occluded; hình học cần rà khi có góc ít che hơn.,khong
+2,L4,s01f15,16796,Bus,HAN,HAN,2,E8,nhe,co,T,HAN rà thay lượt K1. R-03181-01. cam01/cam03/cam06: sedan trắng tiền cảnh che phần dưới bên trái của xe buýt. Đã bật occluded trên CVAT.,khong
+2,L4,s02f57,16800,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay lượt K1. R-03181-01. cam01/cam03: SUV trắng gần hơn che một phần thân và đuôi xe tối màu. Đã bật occluded trên CVAT.,khong
+2,L4,s03f18,16806,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay lượt K1. R-03181-01. cam05/cam09: SUV đỏ tiền cảnh che phần bên phải và góc dưới van bạc. Đã bật occluded trên CVAT.,khong
+2,L4,s05f17,16860,Car,HAN,HAN,2,E8,nhe,co,T,HAN rà thay lượt K1. R-03181-01. cam01/cam03/cam07: sedan xám gần hơn che một phần thân dưới xe đỏ. Đã bật occluded trên CVAT.,khong
+2,L4,s03f18,16866,Car,HAN,HAN,2,E5,chinh,co,T,"HAN rà thay lượt K1. R-03181-07. Cam09 thấy một van riêng sau 64744; cam05 bị xe gần che nhiều hơn. Cụm r0 64657 có 23 điểm ở dải y=28,62–31,57 m, tách khỏi 64744 và sedan 64639 ở làn kế bên. Đã thêm hộp Car trên CVAT, bật occluded; kích thước ước lượng.",khong
+2,L4,s03f18,16815,Car,HAN,HAN,3,E1,nang,co,T,HAN rà thay K2. R-03181-03. Cam06 cho thấy rõ lưới tản nhiệt và đèn pha ở đầu bên trái ảnh; hướng +yaw cũ chiếu về đuôi. Đảo yaw 180° và giữ nguyên tâm/kích thước.,khong
+2,L4,s05f17,16864,Car,HAN,HAN,3,E3,chinh,co,T,"HAN rà thay K2. R-03181-06. Thu rộng van từ 2,39 m còn 2,10 m và dịch tâm ngang 0,12 m; vùng chiếu bám mép xe hơn, vẫn chứa 633 điểm. Chiều cao giữ 2,58 m do phần đáy bị hàng cây che và còn cờ E3.",co

@@ -1,0 +1,8 @@
+frame,box_id_vong1,ma_loi,quyet_dinh,bang_chung,nguoi_ra,pham_vi,box_id_cvat
+s02f13,15935,E8,giu_tam_cho_phan_xu,"31 điểm, dải cao 0,351 m, tâm cách LiDAR 27,91 m. Cam01/cam03 và khung lân cận vẫn bị sedan phía trước che đúng vùng hộp. Chưa xác nhận có vật riêng.",HAN,ra_thay_K2_L2_R2,16759
+s03f44,16002,E8,giu_tam_cho_phan_xu,"25 điểm, dải cao 0,440 m, tâm cách LiDAR 37,62 m. Cam01/cam03/cam07 bị xe hoặc gương gần che. Xe buýt cắt ngang ở khung liền kề làm việc đối chiếu thêm khó; chưa xác định được xe riêng hay hướng.",HAN,ra_thay_K2_L2_R2,16772
+s03f44,64891,E8,giu_tam_cho_phan_xu,"11 điểm gần đồng cao, dải cao 0,002 m, tâm cách LiDAR 32,69 m. Cam01/cam03 bị sedan gần che. Chưa đủ bằng chứng hình học hoặc ID để ghép chính thức với 16003.",HAN,ra_thay_K2_L2_R2,16773
+s05f46,16048,E6,giu_hop_co_nham,"434 điểm, dải cao 0,854 m, tâm cách LiDAR 11,53 m. Cam01/cam06 thấy thân xe trắng sau hàng cây. Giữ Car và occluded=1, không tính lỗi E6.",HAN,ra_thay_K2_L2_R2,16785
+s01f09,64907,E6,giu_hop_da_bat_occluded,"Cam06 frame 9 thấy mui xe trắng sau tán cây; các frame lân cận hỗ trợ nhận diện. Giữ Car, bật occluded. Điểm vùng thân xe chưa đủ để đổi hình học.",HAN,ra_thay_K2_L2_R2,16743
+s05f46,,E5,da_gan,"Đã thêm hộp Truck, kiểm lại được trên CVAT. Dài/rộng/cao ước lượng từ hai camera và cụm LiDAR.",HAN,ra_thay_K2_L2_R2,16787
+s02f13,15933,E4,doi_pedestrian,Cam09 đủ thấy người áo be đang đứng đi cạnh xe và dắt tay lái. Đổi lớp và thu hộp theo thân người.,HAN,ra_thay_K2_L2_R2,16758

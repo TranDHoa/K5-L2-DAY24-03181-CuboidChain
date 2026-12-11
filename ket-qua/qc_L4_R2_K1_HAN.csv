@@ -1,0 +1,9 @@
+frame,box_id_vong1,co,quyet_dinh,bang_chung,box_id_cvat,nguoi_ra
+s03f18,64643,E8,giu_tam_cho_kiem_K2,Cam07 thấy thân và chân; bánh xe đạp chỉ lấn phần thấp. Chưa thấy phần che đáng kể.,16812,HAN
+s03f18,64648,E8,giu_hop,"Cam06 quan sát thân sedan, không thấy vật che rõ tại phần hiện quan sát được.",16815,HAN
+s04f04,64667,E7,giu_tam_cho_kiem,Cam01/cam03 cho thấy đuôi xe đúng vùng chiếu; trung vị cụm điểm nằm về mặt đuôi do góc nhìn. Chưa xác nhận lệch tâm vật.,16831,HAN
+s04f04,64669,E7,giu_tam_cho_kiem,Cam08/cam09 xác nhận mặt trước xe. Điểm chủ yếu trên mặt trước; chưa đủ bằng chứng để dời tâm theo số đo script.,16833,HAN
+s05f17,64715,E8,giu_hop,Cam06 thấy thân và bánh của SUV trắng; cam01 có cây ở mép phía sau. Cần xét lại nếu có bằng chứng che đáng kể.,16857,HAN
+s05f17,64752,E6,giu_hop_co_nham,"Cam05/cam06 thấy cabin, thùng và bánh xe tải xanh; 6211 điểm trong hộp. Hàng cây che phần dưới.",16863,HAN
+s05f17,64753,E3,giu_tam_cho_kiem_K2,"Cam05/cam09 và frame kế cho thấy van thân cao có cửa sổ. Hàng cây che phần dưới, chưa thấy đủ đáy để xác minh cao 2,58 m.",16864,HAN
+s03f18,,E5,da_bo_sung_Car,Cam09 thấy van riêng sau van bạc; 23 điểm của cụm tham chiếu r0 64657 phân bố theo hông xe. Đã căn hộp ước lượng và bật occluded.,16866,HAN

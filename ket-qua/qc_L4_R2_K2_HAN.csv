@@ -1,0 +1,9 @@
+frame,box_id_vong1,co,quyet_dinh,bang_chung,box_id_cvat,nguoi_ra
+s03f18,64643,E8,giu_occluded_0,Cam01/cam07 thấy thân và chân người đi bộ riêng; bánh xe đạp chỉ lấn phần nhỏ vùng thấp. Không xác nhận che khuất đáng kể.,16812,HAN
+s03f18,64648,E8,giu_occluded_0,Cam06 thấy xe bạc tách rõ và không có vật che lớn; giữ occluded=0. Đã sửa riêng E1 sau khi xác định lưới tản nhiệt ở phía trái ảnh.,16815,HAN
+s04f04,64667,E7,giu_tam_cho_kiem,Cam01/cam03 cho thấy đuôi xe đúng vùng chiếu; trung vị cụm điểm nằm về mặt đuôi do góc nhìn. Chưa xác nhận lệch tâm vật.,16831,HAN
+s04f04,64669,E7,giu_tam_cho_kiem,Cam08/cam09 xác nhận mặt trước xe. Điểm chủ yếu trên mặt trước; chưa đủ bằng chứng để dời tâm theo số đo script.,16833,HAN
+s05f17,64715,E8,giu_hop,Cam06 thấy thân và bánh của SUV trắng; cam01 có cây ở mép phía sau. Cần xét lại nếu có bằng chứng che đáng kể.,16857,HAN
+s05f17,64752,E6,giu_hop_co_nham,"Cam05/cam06 thấy cabin, thùng và bánh xe tải xanh; 6211 điểm trong hộp. Hàng cây che phần dưới.",16863,HAN
+s05f17,64753,E3,da_thu_rong_chieu_cao_cho_phan_xu,"Thu rộng 2,39 → 2,10 m, dịch ngang 0,12 m. Vẫn chứa 633 điểm. Chưa thấy gầm xe qua hàng cây để chốt chiều cao 2,58 m.",16864,HAN
+s03f18,,E5,giu_hop_K1,Cam09 ở frame 18 và frame lân cận cho thấy van riêng phía sau van bạc. Hộp có 25 điểm trong cụm chính; giữ Car và occluded=1.,16866,HAN
