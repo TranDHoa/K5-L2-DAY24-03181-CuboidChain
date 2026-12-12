@@ -1,0 +1,56 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "HAN",
+      "ma_loi": "E1",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "HAN",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "HAN",
+      "ma_loi": "E4",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "HAN",
+      "ma_loi": "E5",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "HAN",
+      "ma_loi": "E8",
+      "so_loi": 12
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "HAN",
+      "ma_loi": "E1",
+      "so_loi": 1
+    },
+    {
+      "k1": "HAN",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "HUYEN",
+      "ma_loi": "E4",
+      "so_loi": 1
+    },
+    {
+      "k1": "HUYEN",
+      "ma_loi": "E5",
+      "so_loi": 1
+    },
+    {
+      "k1": "HUYEN",
+      "ma_loi": "E8",
+      "so_loi": 1
+    }
+  ]
+}

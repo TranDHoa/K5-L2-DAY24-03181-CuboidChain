@@ -29,4 +29,4 @@ Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở v
 | HOA | | |
 | HAN | | |
 | PHONG | | |
-| HUYEN | | |
+| HUYEN | Tác giả L4 vòng 1 trên 6 frame; đã xuất snapshot r0/r1 và xử lý các hộp L4 theo camera/LiDAR. Có snapshot L2 K2 và L3 K1 vòng 1 nhưng audit hiện hành chưa khép đủ. | Vòng 2 chưa có lượt độc lập được xác nhận; không nhận output HAN làm thay. Hoàn thiện QC5 sau khi bộ snapshot v1 được khóa. |

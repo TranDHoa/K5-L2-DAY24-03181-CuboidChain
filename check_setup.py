@@ -17,7 +17,8 @@ from urllib.request import urlopen
 
 ROOT = Path(__file__).resolve().parent
 SCRIPTS = ("session.py", "export_snapshot.py", "checks_starter.py", "audit_report.py")
-CVAT_TIMEOUT = 5
+# CVAT local can exceed five seconds while auth/task services warm up.
+CVAT_TIMEOUT = 30
 
 
 def cvat_branch(version):

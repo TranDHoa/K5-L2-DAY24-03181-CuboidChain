@@ -1,0 +1,13 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC-L2-16759,L2,s02f13,16759,Car,27.91,,E8,nhe,R-03181-01,1,"HAN: 31 điểm; sedan phía trước che vùng hộp; cần HUYEN kiểm camera/LiDAR"
+QC-L2-16772,L2,s03f44,16772,Car,37.62,,E8,nhe,R-03181-01,1,"HAN: 25 điểm; xe/gương che; xe buýt ở frame liền kề; chờ Coach"
+QC-L2-16773,L2,s03f44,16773,Car,32.69,,E8,nhe,R-03181-01,1,"HAN: 11 điểm; dải cao 0,002 m; chưa ghép ID chính thức"
+QC-L2-16785,L2,s05f46,16785,Car,11.53,,E6,chinh,R-03181-02,1,"HAN giữ hộp và bật occluded; cần xác nhận có xe thật hay hộp nhầm"
+QC-L2-16743,L2,s01f09,16743,Car,,,E6,chinh,R-03181-01,1,"HAN thấy mui xe trắng sau tán cây; cần xác nhận vật và mức che"
+QC-L2-16787,L2,s05f46,16787,Truck,46.28,,E5,chinh,R-03181-07,1,"HAN thêm Truck; kích thước ước lượng 4,48 x 2,06 x 3,03 m; cần kiểm"
+QC-L2-16758,L2,s02f13,16758,Pedestrian,30.77,,E4,nang,R-03181-05,1,"HAN đổi Cyclist thành Pedestrian; cần kiểm class và hộp"
+QC-L4-16812,L4,s03f18,16812,Pedestrian,, ,E8,nhe,R-03181-01,1,"HAN giữ occluded=0; cần kiểm người và xe đạp tiền cảnh"
+QC-L4-16831,L4,s04f04,16831,Car,, ,E7,chinh,R-03181-06,1,"HAN giữ tạm; điểm dồn về phía đuôi; cần kiểm lệch tâm"
+QC-L4-16833,L4,s04f04,16833,Car,, ,E7,chinh,R-03181-06,1,"HAN giữ tạm; điểm dồn về mặt trước; cần kiểm lệch tâm"
+QC-L4-16864,L4,s05f17,16864,Car,, ,E3,chinh,R-03181-06,1,"HAN thu rộng 2,39 xuống 2,10 m; chiều cao 2,58 m chưa xác minh"
+QC-L4-16866,L4,s03f18,16866,Car,30.56,,E5,chinh,R-03181-07,1,"HAN bổ sung Car phía sau van bạc; hộp và kích thước ước lượng"

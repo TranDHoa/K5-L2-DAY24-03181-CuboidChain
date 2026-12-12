@@ -13,15 +13,15 @@ Cách tính mức đạt (RUBRIC): mức đạt = (vòng 2 − vòng 1) / (mục
 | HOA | | | | | | chưa đo | |
 | HAN | Giữ hộp ma pre-label trên hàng rào/hàng cây: 12 E6 / 61 hộp `r1_L2_T` | Chiếu từng hộp lên camera trước khi lưu; dùng `R_HEDGE` làm cờ soi lại | Lỗi E6 (T + PL) do K1, K2 ghi / 10 hộp `r_L2_T` | 1,97 (12/61) | ≤ 1,0 | 0,00 tạm tính (0/49) | Chưa chốt |
 | PHONG | L3 T còn 5 ca chuyển K1 phân xử trên 87 hộp | Rà camera/LiDAR và ghi quyết định có căn cứ trước khi bàn giao; giữ danh sách ca còn cần K1 phân xử | Số ca tác giả chuyển K1 phân xử / 10 hộp T trên cùng 6 frame L3; chỉ số quá trình, chờ nhóm/Coach chấp nhận | 0,57 (5/87 × 10) | ≤0,25 | chưa đo | |
-| HUYEN | | | | | | chưa đo | |
+| HUYEN | L4 vòng 1 có 6 lỗi E5 của tác giả trên 73 hộp theo audit lịch sử; audit hiện hành chưa đủ để chốt lại | Không nhận lượt HAN làm thay là kết quả cá nhân; hoàn thiện kiểm độ phủ ≤50 m và ghi quyết định bằng camera/LiDAR khi có lượt độc lập | Số lỗi E5 tác giả trên 10 hộp L4, cùng định nghĩa và bộ snapshot đã khóa | 0,82 (6/73 × 10; chỉ số lịch sử, chưa xác nhận) | Chốt sau khi có audit vòng 2 hợp lệ | chưa đo | Không tính mức đạt khi chưa có lượt vòng 2 độc lập |
 
 Mức đạt trung bình: chưa tính. Điểm cải thiện nhóm: chưa tính.
 
 ## Kết luận có số (3 dòng)
 
-1. 
-2. 
-3. 
+1. L4 tác giả HUYEN có 6 lỗi E5 trên 73 hộp theo audit lịch sử; không dùng để chốt hiệu suất vì audit hiện hành chưa đủ căn cứ.
+2. Vòng 2 chưa có lượt độc lập nào xác nhận do HUYEN thực hiện; L2/L4 do HAN làm thay, L3 chưa có snapshot vòng 2.
+3. QC5 chưa có mẫu hoặc frame sweep; trạng thái hồ sơ là HOLD cho tới khi khóa bộ v1 và kiểm tra thực tế.
 
 ## Lưu ý
 
