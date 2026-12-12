@@ -1,5 +1,5 @@
 qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
-QC-L2-16759,L2,s02f13,16759,Car,27.91,,E8,nhe,R-03181-01,1,"HAN: 31 điểm; sedan phía trước che vùng hộp; cần HUYEN kiểm camera/LiDAR"
+QC-L2-16759,L2,s02f13,16759,Car,27.91,,E8,nhe,R-03181-01,1,"HAN: 31 điểm; sedan phía trước che vùng hộp; cần HUYEN kiểm camera/LiDAR. K2 L2 không có snapshot L2 vòng 2 nên chưa đối chiếu được"
 QC-L2-16772,L2,s03f44,16772,Car,37.62,,E8,nhe,R-03181-01,1,"HAN: 25 điểm; xe/gương che; xe buýt ở frame liền kề; chờ Coach"
 QC-L2-16773,L2,s03f44,16773,Car,32.69,,E8,nhe,R-03181-01,1,"HAN: 11 điểm; dải cao 0,002 m; chưa ghép ID chính thức"
 QC-L2-16785,L2,s05f46,16785,Car,11.53,,E6,chinh,R-03181-02,1,"HAN giữ hộp và bật occluded; cần xác nhận có xe thật hay hộp nhầm"

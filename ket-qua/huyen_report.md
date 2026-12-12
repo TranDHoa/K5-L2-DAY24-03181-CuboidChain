@@ -146,3 +146,33 @@ Các quyết định khuyến nghị:
 ## 7. Kết luận báo cáo
 
 HUYEN đã hoàn thành chắc chắn phần tác giả L4 vòng 1 và đã tạo một số snapshot kiểm vòng 1. Các kết quả vòng 2 L2/L4 được đưa vào báo cáo nhóm theo đúng người thực hiện là HAN. Do L3 vòng 2 còn thiếu và QC5 chưa có mẫu/frame sweep, trạng thái nghiệm thu hiện tại là **HOLD**, chưa đủ cơ sở để Release.
+
+## 8. Bằng chứng LiDAR đã đo cho các ca cần rà
+
+Các backup vòng 1 mới thêm cho phép đo định lượng số điểm trong hộp và ước lượng mặt đường cục bộ. Kết quả lưu ở `local/huyen_lidar_evidence.md` và `local/huyen_lidar_evidence.json` (file nội bộ, không nộp lên fork).
+
+Tóm tắt số đo:
+
+| Phần | Frame | ID | Điểm trong hộp | Đáy hộp | Median vành đai 4–10 m |
+|---|---|---:|---:|---:|---:|
+| L3 | s01f32 | 5425 | 52 | -1,158 | -0,686 |
+| L3 | s02f28 | 5471 | 106 | -0,721 | -0,525 |
+| L3 | s03f10 | 5765 | 287 | -1,570 | -0,444 |
+| L3 | s03f57 | 5527 | 155 | -0,994 | -0,905 |
+| L3 | s03f57 | 5764 | 456 | -1,550 | 0,157 |
+| L3 | s04f52 | 5557 | 27 | -2,424 | -1,432 |
+| L2 | s01f09 | 15892 | 234 | -1,455 | -0,905 |
+| L2 | s01f09 | 15904 | 71 | -1,330 | -0,975 |
+| L2 | s02f45 | 15968 | 227 | -2,329 | -0,884 |
+| L2 | s03f44 | 15995 | 82 | -1,261 | -0,565 |
+| L2 | s03f44 | 16003 | 13 | -1,851 | -1,205 |
+| L2 | s05f46 | 5666 | 2708 | -1,750 | -0,822 |
+
+Ý nghĩa:
+
+- `s03f44/16003` chỉ có 13 điểm: điểm yếu, cần camera để xác nhận có vật thật.
+- `s05f46/5666` có 2708 điểm: mạnh, nhưng vẫn cần xác minh quan hệ với hộp K2 `64905`.
+- `s02f28/5471` và `s03f57/5527` lệch đáy so với median nhỏ, chưa đủ căn cứ kết luận lỗi E2.
+- Các median ở vùng nhiều vật (`5764`, `15968`) không đại diện cho mặt đường, nên không tự dời hộp.
+
+Các số đo này là phép sàng lọc, **không thay thế kiểm camera/Top/Side/Front** và chưa được ghi thành dòng audit.
