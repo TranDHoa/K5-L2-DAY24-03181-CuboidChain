@@ -19,9 +19,9 @@ Mức đạt trung bình: chưa tính. Điểm cải thiện nhóm: chưa tính.
 
 ## Kết luận có số (3 dòng)
 
-1. L4 tác giả HUYEN có 6 lỗi E5 trên 73 hộp theo audit lịch sử; không dùng để chốt hiệu suất vì audit hiện hành chưa đủ căn cứ.
-2. Vòng 2 chưa có lượt độc lập nào xác nhận do HUYEN thực hiện; L2/L4 do HAN làm thay, L3 chưa có snapshot vòng 2.
-3. QC5 chưa có mẫu hoặc frame sweep; trạng thái hồ sơ là HOLD cho tới khi khóa bộ v1 và kiểm tra thực tế.
+1. QC5 đã có mẫu 60 cuboid (L2 30, L4 30) trong bán kính 50 m và nhật ký 24 frame; cả 60 dòng đang ở trạng thái chờ xác nhận camera/Side/Top/Front.
+2. Vòng 2 chưa có lượt độc lập nào xác nhận do HUYEN thực hiện; L2/L4 do HAN làm thay, và còn thiếu 6 snapshot vòng 2 L1/L3.
+3. Quyết định QC5 hiện tại là HOLD: chưa đủ kiểm độc lập và chưa có số Gold để đối chiếu.
 
 ## Lưu ý
 

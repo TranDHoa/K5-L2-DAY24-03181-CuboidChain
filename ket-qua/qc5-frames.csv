@@ -1,7 +1,25 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
-L2,s02f13,QC-F-L2-s02f13,cho_quét,,27.91,E8,nhe,R-03181-01,"Frame có các ca 16759, 16758, 16754, 16755, 16747, 16751; chưa phải frame sweep QC5 hoàn chỉnh",HAN,,"HUYEN cần quét toàn frame để tìm vật thiếu"
-L2,s03f44,QC-F-L2-s03f44,cho_quét,,37.62,E8,nhe,R-03181-01,"Frame có các ca 16772 và 16773; có xe/gương che và ID chưa ghép",HAN,Coach,"Chưa kết luận vật riêng"
-L2,s05f46,QC-F-L2-s05f46,cho_quét,,46.28,E5,chinh,R-03181-07,"Frame có ca Truck 16787 và hộp 16785; cần quét vùng quanh xe và hàng cây",HAN,,"Chưa đủ thay thế cho frame sweep"
-L4,s03f18,QC-F-L4-s03f18,cho_quét,,30.56,E5,chinh,R-03181-07,"Frame có E8, E5 bổ sung 16866 và các hộp bị che; cần quét toàn vùng ≤50 m",HAN,,"Chưa xác nhận vật thiếu ngoài các ca đã biết"
-L4,s04f04,QC-F-L4-s04f04,cho_quét,, ,E7,chinh,R-03181-06,"Frame có các cờ 16831, 16833 và hộp bị che; cần kiểm Side/Front/Top",HAN,Coach,"Chưa xác nhận lệch tâm"
-L4,s05f17,QC-F-L4-s05f17,cho_quét,, ,E3,chinh,R-03181-06,"Frame có 64715, 64752, 64753; cây che phần dưới",HAN,Coach,"Chưa xác minh kích thước và vật che"
+L1,s01f41,FS-L1-s01f41,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L1,s01f50,FS-L1-s01f50,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L1,s02f36,FS-L1-s02f36,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L1,s03f03,FS-L1-s03f03,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L1,s04f17,FS-L1-s04f17,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L1,s05f01,FS-L1-s05f01,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L2,s01f09,FS-L2-s01f09,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L2,s02f13,FS-L2-s02f13,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L2,s02f45,FS-L2-s02f45,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L2,s03f44,FS-L2-s03f44,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L2,s04f39,FS-L2-s04f39,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L2,s05f46,FS-L2-s05f46,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L3,s01f32,FS-L3-s01f32,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L3,s02f28,FS-L3-s02f28,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L3,s03f10,FS-L3-s03f10,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L3,s03f57,FS-L3-s03f57,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L3,s04f52,FS-L3-s04f52,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L3,s05f37,FS-L3-s05f37,thieu_snapshot_v2,,,,,,,,,Thiếu snapshot vòng 2 của phần việc; chưa thể sweep chính thức.
+L4,s01f15,FS-L4-s01f15,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L4,s02f57,FS-L4-s02f57,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L4,s03f18,FS-L4-s03f18,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L4,s04f04,FS-L4-s04f04,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L4,s04f47,FS-L4-s04f47,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.
+L4,s05f17,FS-L4-s05f17,chua_quet,,,,,,,,,Chưa có frame sweep camera/LiDAR.

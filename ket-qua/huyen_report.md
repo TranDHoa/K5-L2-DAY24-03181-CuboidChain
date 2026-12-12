@@ -92,7 +92,7 @@ Kết luận: đây là **bằng chứng kết quả nhóm do HAN làm thay**, c
 - L2 K1 vòng 2: HAN làm thay.
 - L3 K2 vòng 2: chưa có snapshot hoặc audit.
 - L4 T vòng 2: HAN làm thay.
-- QC5 toàn nhóm: đã tạo bảng tạm `qc5.csv` và `qc5-frames.csv` từ các ca mở trong hồ sơ HAN; chưa đủ hạn ngạch 60 cuboid và chưa thay thế cho kiểm camera/LiDAR thực tế.
+- QC5 toàn nhóm: đã có mẫu **60 cuboid** từ bộ K2 vòng 2 (L2 30, L4 30) trong `qc5.csv` và nhật ký **24 frame** trong `qc5-frames.csv`; tất cả 60 dòng đang ở trạng thái `ambiguous_pending=1` vì chưa có xác nhận camera/Side/Top/Front, và L1/L3 vòng 2 còn thiếu nên mẫu chưa phủ hết bốn phần việc.
 - Chỉ số cải thiện cá nhân HUYEN: chưa đo vì không có lượt vòng 2 độc lập của HUYEN.
 
 ## 5. Các mục cần HUYEN kiểm lại trên camera/LiDAR

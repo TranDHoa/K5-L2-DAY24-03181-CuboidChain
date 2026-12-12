@@ -1,13 +1,61 @@
 qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
-QC-L2-16759,L2,s02f13,16759,Car,27.91,,E8,nhe,R-03181-01,1,"HAN: 31 điểm; sedan phía trước che vùng hộp; cần HUYEN kiểm camera/LiDAR. K2 L2 không có snapshot L2 vòng 2 nên chưa đối chiếu được"
-QC-L2-16772,L2,s03f44,16772,Car,37.62,,E8,nhe,R-03181-01,1,"HAN: 25 điểm; xe/gương che; xe buýt ở frame liền kề; chờ Coach"
-QC-L2-16773,L2,s03f44,16773,Car,32.69,,E8,nhe,R-03181-01,1,"HAN: 11 điểm; dải cao 0,002 m; chưa ghép ID chính thức"
-QC-L2-16785,L2,s05f46,16785,Car,11.53,,E6,chinh,R-03181-02,1,"HAN giữ hộp và bật occluded; cần xác nhận có xe thật hay hộp nhầm"
-QC-L2-16743,L2,s01f09,16743,Car,,,E6,chinh,R-03181-01,1,"HAN thấy mui xe trắng sau tán cây; cần xác nhận vật và mức che"
-QC-L2-16787,L2,s05f46,16787,Truck,46.28,,E5,chinh,R-03181-07,1,"HAN thêm Truck; kích thước ước lượng 4,48 x 2,06 x 3,03 m; cần kiểm"
-QC-L2-16758,L2,s02f13,16758,Pedestrian,30.77,,E4,nang,R-03181-05,1,"HAN đổi Cyclist thành Pedestrian; cần kiểm class và hộp"
-QC-L4-16812,L4,s03f18,16812,Pedestrian,, ,E8,nhe,R-03181-01,1,"HAN giữ occluded=0; cần kiểm người và xe đạp tiền cảnh"
-QC-L4-16831,L4,s04f04,16831,Car,, ,E7,chinh,R-03181-06,1,"HAN giữ tạm; điểm dồn về phía đuôi; cần kiểm lệch tâm"
-QC-L4-16833,L4,s04f04,16833,Car,, ,E7,chinh,R-03181-06,1,"HAN giữ tạm; điểm dồn về mặt trước; cần kiểm lệch tâm"
-QC-L4-16864,L4,s05f17,16864,Car,, ,E3,chinh,R-03181-06,1,"HAN thu rộng 2,39 xuống 2,10 m; chiều cao 2,58 m chưa xác minh"
-QC-L4-16866,L4,s03f18,16866,Car,30.56,,E5,chinh,R-03181-07,1,"HAN bổ sung Car phía sau van bạc; hộp và kích thước ước lượng"
+QC-001,L2,s02f13,16747,Car,4.18,,,,,1,Snapshot K2 L2; dist=4.18m; occluded=1; LiDAR points in box=2541; chưa kiểm camera/Side/Top/Front
+QC-002,L2,s01f09,16746,Car,5.07,,,,,1,Snapshot K2 L2; dist=5.07m; occluded=0; LiDAR points in box=2656; chưa kiểm camera/Side/Top/Front
+QC-003,L2,s02f13,16750,Car,7.87,,,,,1,Snapshot K2 L2; dist=7.87m; occluded=0; LiDAR points in box=2631; chưa kiểm camera/Side/Top/Front
+QC-004,L2,s02f13,16751,Car,9.85,,,,,1,Snapshot K2 L2; dist=9.85m; occluded=1; LiDAR points in box=1346; chưa kiểm camera/Side/Top/Front
+QC-005,L2,s02f13,16748,Car,11.38,,,,,1,Snapshot K2 L2; dist=11.38m; occluded=0; LiDAR points in box=777; chưa kiểm camera/Side/Top/Front
+QC-006,L2,s03f44,16771,Cyclist,12.72,,,,,1,Snapshot K2 L2; dist=12.72m; occluded=0; LiDAR points in box=235; chưa kiểm camera/Side/Top/Front
+QC-007,L2,s02f13,16754,Car,13.21,,,,,1,Snapshot K2 L2; dist=13.21m; occluded=1; LiDAR points in box=889; chưa kiểm camera/Side/Top/Front
+QC-008,L2,s01f09,16740,Cyclist,14.18,,,,,1,Snapshot K2 L2; dist=14.18m; occluded=1; LiDAR points in box=136; chưa kiểm camera/Side/Top/Front
+QC-009,L2,s01f09,16745,Truck,14.81,,,,,1,Snapshot K2 L2; dist=14.81m; occluded=1; LiDAR points in box=1031; chưa kiểm camera/Side/Top/Front
+QC-010,L2,s02f13,16749,Car,15.84,,,,,1,Snapshot K2 L2; dist=15.84m; occluded=0; LiDAR points in box=721; chưa kiểm camera/Side/Top/Front
+QC-011,L2,s01f09,16743,Car,18.08,,,,,1,Snapshot K2 L2; dist=18.08m; occluded=1; LiDAR points in box=769; chưa kiểm camera/Side/Top/Front
+QC-012,L2,s01f09,16744,Car,20.36,,,,,1,Snapshot K2 L2; dist=20.36m; occluded=0; LiDAR points in box=280; chưa kiểm camera/Side/Top/Front
+QC-013,L2,s01f09,16741,Car,22.94,,,,,1,Snapshot K2 L2; dist=22.94m; occluded=0; LiDAR points in box=254; chưa kiểm camera/Side/Top/Front
+QC-014,L2,s02f13,16758,Pedestrian,26.91,,,,,1,Snapshot K2 L2; dist=26.91m; occluded=1; LiDAR points in box=36; chưa kiểm camera/Side/Top/Front
+QC-015,L2,s01f09,16742,Car,27.42,,,,,1,Snapshot K2 L2; dist=27.42m; occluded=0; LiDAR points in box=422; chưa kiểm camera/Side/Top/Front
+QC-016,L2,s01f09,16738,Car,29.71,,,,,1,Snapshot K2 L2; dist=29.71m; occluded=1; LiDAR points in box=105; chưa kiểm camera/Side/Top/Front
+QC-017,L2,s02f13,16788,Cyclist,30.78,,,,,1,Snapshot K2 L2; dist=30.78m; occluded=0; LiDAR points in box=46; chưa kiểm camera/Side/Top/Front
+QC-018,L2,s02f13,16752,Car,32.18,,,,,1,Snapshot K2 L2; dist=32.18m; occluded=1; LiDAR points in box=51; chưa kiểm camera/Side/Top/Front
+QC-019,L2,s03f44,16773,Car,32.71,,,,,1,Snapshot K2 L2; dist=32.71m; occluded=0; LiDAR points in box=11; chưa kiểm camera/Side/Top/Front
+QC-020,L2,s02f45,16761,Car,33.66,,,,,1,Snapshot K2 L2; dist=33.66m; occluded=1; LiDAR points in box=97; chưa kiểm camera/Side/Top/Front
+QC-021,L2,s04f39,16774,Car,35.51,,,,,1,Snapshot K2 L2; dist=35.51m; occluded=0; LiDAR points in box=119; chưa kiểm camera/Side/Top/Front
+QC-022,L2,s02f13,16753,Car,35.53,,,,,1,Snapshot K2 L2; dist=35.53m; occluded=0; LiDAR points in box=111; chưa kiểm camera/Side/Top/Front
+QC-023,L2,s04f39,16779,Car,36.84,,,,,1,Snapshot K2 L2; dist=36.84m; occluded=0; LiDAR points in box=97; chưa kiểm camera/Side/Top/Front
+QC-024,L2,s03f44,16772,Car,37.62,,,,,1,Snapshot K2 L2; dist=37.62m; occluded=0; LiDAR points in box=25; chưa kiểm camera/Side/Top/Front
+QC-025,L2,s01f09,16739,Car,39.28,,,,,1,Snapshot K2 L2; dist=39.28m; occluded=1; LiDAR points in box=51; chưa kiểm camera/Side/Top/Front
+QC-026,L2,s02f45,16765,Car,40.26,,,,,1,Snapshot K2 L2; dist=40.26m; occluded=1; LiDAR points in box=62; chưa kiểm camera/Side/Top/Front
+QC-027,L2,s05f46,16787,Truck,46.29,,,,,1,Snapshot K2 L2; dist=46.29m; occluded=1; LiDAR points in box=167; chưa kiểm camera/Side/Top/Front
+QC-028,L2,s04f39,16780,Car,46.40,,,,,1,Snapshot K2 L2; dist=46.40m; occluded=0; LiDAR points in box=49; chưa kiểm camera/Side/Top/Front
+QC-029,L2,s04f39,16782,Car,48.56,,,,,1,Snapshot K2 L2; dist=48.56m; occluded=0; LiDAR points in box=56; chưa kiểm camera/Side/Top/Front
+QC-030,L2,s03f44,16770,Car,49.25,,,,,1,Snapshot K2 L2; dist=49.25m; occluded=0; LiDAR points in box=38; chưa kiểm camera/Side/Top/Front
+QC-031,L4,s01f15,16790,Car,3.70,,,,,1,Snapshot K2 L4; dist=3.70m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-032,L4,s03f18,16807,Cyclist,9.14,,,,,1,Snapshot K2 L4; dist=9.14m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-033,L4,s03f18,16818,Cyclist,9.16,,,,,1,Snapshot K2 L4; dist=9.16m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-034,L4,s03f18,16814,Cyclist,9.65,,,,,1,Snapshot K2 L4; dist=9.65m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-035,L4,s03f18,16827,Cyclist,11.14,,,,,1,Snapshot K2 L4; dist=11.14m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-036,L4,s01f15,16789,Car,12.14,,,,,1,Snapshot K2 L4; dist=12.14m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-037,L4,s05f17,16863,Truck,12.48,,,,,1,Snapshot K2 L4; dist=12.48m; occluded=1; chưa kiểm camera/Side/Top/Front
+QC-038,L4,s03f18,16820,Cyclist,14.85,,,,,1,Snapshot K2 L4; dist=14.85m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-039,L4,s03f18,16812,Pedestrian,16.03,,,,,1,Snapshot K2 L4; dist=16.03m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-040,L4,s01f15,16793,Car,19.39,,,,,1,Snapshot K2 L4; dist=19.39m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-041,L4,s02f57,16799,Car,20.28,,,,,1,Snapshot K2 L4; dist=20.28m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-042,L4,s02f57,16797,Car,20.85,,,,,1,Snapshot K2 L4; dist=20.85m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-043,L4,s01f15,16791,Car,22.23,,,,,1,Snapshot K2 L4; dist=22.23m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-044,L4,s01f15,16795,Pedestrian,22.88,,,,,1,Snapshot K2 L4; dist=22.88m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-045,L4,s03f18,16817,Pedestrian,26.28,,,,,1,Snapshot K2 L4; dist=26.28m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-046,L4,s03f18,16825,Pedestrian,26.79,,,,,1,Snapshot K2 L4; dist=26.79m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-047,L4,s03f18,16813,Pedestrian,27.52,,,,,1,Snapshot K2 L4; dist=27.52m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-048,L4,s01f15,16796,Bus,28.42,,,,,1,Snapshot K2 L4; dist=28.42m; occluded=1; chưa kiểm camera/Side/Top/Front
+QC-049,L4,s02f57,16798,Car,32.17,,,,,1,Snapshot K2 L4; dist=32.17m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-050,L4,s01f15,16792,Car,33.67,,,,,1,Snapshot K2 L4; dist=33.67m; occluded=1; chưa kiểm camera/Side/Top/Front
+QC-051,L4,s03f18,16805,Car,33.76,,,,,1,Snapshot K2 L4; dist=33.76m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-052,L4,s01f15,16794,Car,34.51,,,,,1,Snapshot K2 L4; dist=34.51m; occluded=1; chưa kiểm camera/Side/Top/Front
+QC-053,L4,s03f18,16824,Pedestrian,38.69,,,,,1,Snapshot K2 L4; dist=38.69m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-054,L4,s03f18,16823,Pedestrian,38.95,,,,,1,Snapshot K2 L4; dist=38.95m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-055,L4,s03f18,16828,Pedestrian,39.15,,,,,1,Snapshot K2 L4; dist=39.15m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-056,L4,s03f18,16822,Pedestrian,39.26,,,,,1,Snapshot K2 L4; dist=39.26m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-057,L4,s02f57,16801,Car,40.09,,,,,1,Snapshot K2 L4; dist=40.09m; occluded=1; chưa kiểm camera/Side/Top/Front
+QC-058,L4,s04f04,16839,Pedestrian,40.33,,,,,1,Snapshot K2 L4; dist=40.33m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-059,L4,s05f17,16865,Truck,42.05,,,,,1,Snapshot K2 L4; dist=42.05m; occluded=0; chưa kiểm camera/Side/Top/Front
+QC-060,L4,s02f57,16800,Car,46.98,,,,,1,Snapshot K2 L4; dist=46.98m; occluded=1; chưa kiểm camera/Side/Top/Front
